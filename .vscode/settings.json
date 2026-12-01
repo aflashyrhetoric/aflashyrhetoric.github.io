@@ -1,0 +1,41 @@
+{
+  // User settings disable Prettier globally; this project relies on it
+  // (.prettierrc + prettier-plugin-go-template for Hugo templates).
+  "prettier.enable": true,
+  "prettier.requireConfig": true,
+  "editor.formatOnSave": true,
+
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[css]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[tailwindcss]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+
+  "files.associations": {
+    // Hugo templates are Go-templated HTML
+    "*.html": "html",
+    // Tailwind v4 directives (@theme, @source, @plugin, @utility)
+    "*.css": "tailwindcss"
+  },
+  // Fallback if the Tailwind extension isn't installed: don't flag v4 at-rules
+  "css.lint.unknownAtRules": "ignore",
+
+  // Generated output — keep out of search and the file watcher
+  "search.exclude": {
+    "public/**": true,
+    "resources/_gen/**": true,
+    "static/js/**": true,
+    "static/css/**": true
+  },
+  "files.watcherExclude": {
+    "public/**": true,
+    "resources/_gen/**": true
+  }
+}

@@ -1,9 +1,9 @@
-name = "plosive"
+name = "Plosive"
 filename = "plosive"
 thumbnail = "/img/projects/plosive.png"
 thumbnail2 = "/img/projects/plosive@2x.png"
 tagline = "a web application for speech language pathologists"
 description = "A palette of practical power-ups for school-based speech language pathologists to manage their caseloads, session notes, materials, and more."
 hasCircularLogo = false
-archived = false 
-founder = true  # listed under "Founder" on the homepage instead of Projects
+archived = false
+founder = true                                                                                                                                                # listed under "Founder" on the homepage instead of Projects

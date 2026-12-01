@@ -3,7 +3,7 @@
   The upper-text__* / lower-text__* classes and the app-logo SVG are
   animation hooks.
 */}}
-<header class="hero__container">
+<header>
   {{/* {{ partial "debug/template-label" "partials/pages/home.html — intro (box: partials/components/app-logo.html)" }}
   */}}
   <div
@@ -18,7 +18,7 @@
     <p class="upper-text__subheader text-sm opacity-0">@aflashyrhetoric</p>
   </div>
 
-  <p class="text-medium inline-block font-medium no-underline">Kevin Oh</p>
+  <p class="lower-text__wrapper text-medium inline-block font-medium no-underline">Kevin Oh</p>
   <p class="lower-text__wrapper text-ink-muted opacity-0">Software Engineer</p>
 </header>
 
@@ -43,7 +43,7 @@
   {{ partial "home/section-heading.html" (dict "title" "Founder") }}
   <ul class="flex flex-col gap-1 sm:gap-0">
     {{/* data/projects/*.toml entries with `founder = true` */}}
-    {{ range hugo.Data.projects }}
+    {{ range partial "functions/ordered-projects.html" . }}
       {{ if and .founder (not .hidden) }}
         {{ partial "home/list-item.html" (dict "href" (printf "/projects/%s/" .filename) "title" .name "description" .tagline) }}
       {{ end }}
@@ -54,12 +54,12 @@
 <section class="mt-16 sm:mt-24">
   {{ partial "home/section-heading.html" (dict "title" "Projects") }}
   <ul class="flex flex-col gap-1 sm:gap-0">
-    {{ range hugo.Data.projects }}
+    {{ range partial "functions/ordered-projects.html" . }}
       {{ if and (not .archived) (not .hidden) (not .founder) }}
         {{ partial "home/list-item.html" (dict "href" (printf "/projects/%s/" .filename) "title" .name "description" .tagline) }}
       {{ end }}
     {{ end }}
-    {{ partial "home/list-item.html" (dict "href" "/projects/" "title" "All projects →" "description" "Including the archived ones.") }}
+    {{ partial "home/list-item.html" (dict "href" "/projects/" "title" "Other projects →" "description" "Including the archived ones.") }}
   </ul>
 </section>
 

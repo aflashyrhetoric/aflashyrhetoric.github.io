@@ -16,14 +16,14 @@
       {{ partial "modules/header-dev" . }}
 
 
-      <section class="page-projects border border-neutral-300 p-4">
+      <section class="page-projects">
         {{/* {{ partial "debug/template-label" "projects/list.html — active projects (data/projects/*.toml, archived = false)" }}
         */}}
         <h1 class="page-projects__heading mb-3 text-2xl font-bold">
           active projects {{ ":ramen:" | emojify }}
         </h1>
         <div class="project__container space-y-3">
-          {{ range hugo.Data.projects }}
+          {{ range partial "functions/ordered-projects.html" . }}
             {{ if and (not .archived) (not .hidden) (not .founder) }}
               <div
                 class="project__card flex gap-4 border border-neutral-200 p-3"
@@ -57,18 +57,16 @@
         </div>
       </section>
 
-      <section class="page-projects border border-neutral-300 p-4">
-        {{ partial "debug/template-label" "projects/list.html — inactive projects (archived = true)" }}
+      <section class="page-projects">
+        {{/*  {{ partial "debug/template-label" "projects/list.html — inactive projects (archived = true)" }}  */}}
         <h1 class="page-projects__heading text-2xl font-bold">
           inactive projects
         </h1>
         <p class="mb-3 text-neutral-600">
-          inactive projects that have since been sunset, paused, abandoned, or
-          thrown into an incinerator because they displeased me
-          {{ ":crown:" | emojify }}
+          projects that have been sunset, paused indefinitely, or abandoned
         </p>
         <div class="project__container space-y-3">
-          {{ range hugo.Data.projects }}
+          {{ range partial "functions/ordered-projects.html" . }}
             {{ if and .archived (not .hidden) (not .founder) }}
               <div
                 class="project__card flex gap-4 border border-neutral-200 p-3"

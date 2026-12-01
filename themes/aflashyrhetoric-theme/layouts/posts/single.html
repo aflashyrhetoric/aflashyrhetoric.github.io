@@ -13,18 +13,18 @@
   <title>{{ .Title }}</title>
 </head>
 
-  <body class="page-post-single">
+  <body>
     <main class="mx-auto max-w-3xl space-y-6 p-4">
-      {{ partial "debug/template-label" "posts/single.html → <main>" }}
+      {{/*  {{ partial "debug/template-label" "posts/single.html → <main>" }}  */}}
       {{ partial "modules/header-dev" . }}
 
-      <article class="post-single border border-neutral-300 p-4">
-        {{ partial "debug/template-label" "posts/single.html — post" }}
-        <header class="post-single__heading-wrapper mb-4">
-          <h1 class="post-single__heading text-3xl font-bold">{{ .Title }}</h1>
-          <h3 class="post-single__subheading text-neutral-600">by Kevin Oh</h3>
+      <article class="pt-6">
+        {{/*  {{ partial "debug/template-label" "posts/single.html — post" }}  */}}
+        <header class="mb-4">
+          <h1 class="text-3xl font-bold">{{ .Title }}</h1>
+          <h3 class="text-neutral-400">by Kevin Oh</h3>
         </header>
-        <div class="post-single__content-wrapper prose prose-neutral max-w-none">
+        <div class="pt-6 prose prose-neutral max-w-none">
           {{ .Content }}
         </div>
         <a class="btn btn--accent mt-6 inline-block border border-neutral-400 px-3 py-1 underline hover:bg-neutral-100" href="/posts">View All Posts</a>

@@ -4,7 +4,15 @@ theme = "aflashyrhetoric-theme"
 enableEmoji = true
 relativeURLs = true
 
+# No tags/categories are used, and the theme has no templates for them
+disableKinds = ["taxonomy", "term"]
+
 
 # Posts contain inline HTML (the old Blackfriday renderer allowed it by default)
 [markup.goldmark.renderer]
   unsafe = true
+
+[params]
+  # Projects listed here appear first, in this order (by data/projects/<key>.toml).
+  # Unlisted projects follow alphabetically.
+  projectOrder = ["plosive", "audiorender"]

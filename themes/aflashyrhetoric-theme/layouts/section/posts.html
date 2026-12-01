@@ -12,18 +12,18 @@
 
   <body>
     <main class="mx-auto max-w-3xl space-y-6 p-4">
-      {{ partial "debug/template-label" "section/posts.html → <main>" }}
+      {{/*  {{ partial "debug/template-label" "section/posts.html → <main>" }}  */}}
       {{ partial "modules/header-dev" . }}
 
-      <section class="section__container section__container--blog border border-neutral-300 p-4">
-        {{ partial "debug/template-label" "section/posts.html — post list" }}
-        <h1 class="mb-3 text-2xl font-bold">blog {{ ":cat2:" | emojify }}</h1>
+      <section class="section__container section__container--blog">
+        {{/*  {{ partial "debug/template-label" "section/posts.html — post list" }}  */}}
+        <h1 class="mb-3 text-2xl font-bold">blog</h1>
         <div class="section__projects">
-          <ul class="project-box__list divide-y divide-neutral-200">
+          <ul class="project-box__list">
             {{ range where .Site.Pages "Section" "posts" }}
               {{ if ne .Title "posts" }}
               <li class="project-box__list-post py-3">
-                <a class="inner-link block hover:bg-neutral-100" href="{{ .RelPermalink }}">
+                <a class="inner-link block hover:bg-neutral-100 p-4 rounded-md" href="{{ .RelPermalink }}">
                   <span class="post-heading block font-bold underline">{{ .Title }}</span>
                   <span class="post-excerpt mt-1 block text-sm text-neutral-600">
                     {{/* front-matter `summary`, else an auto-generated ~70-word summary */}}

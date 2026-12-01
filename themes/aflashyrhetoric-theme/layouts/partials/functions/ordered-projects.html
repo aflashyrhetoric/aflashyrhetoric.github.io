@@ -1,0 +1,16 @@
+{{/* Returns hugo.Data.projects as a slice: site.Params.projectOrder first
+     (in that order), then every other project alphabetically by key. */}}
+{{ $projects := hugo.Data.projects }}
+{{ $order := site.Params.projectOrder | default slice }}
+{{ $result := slice }}
+{{ range $order }}
+  {{ with index $projects . }}
+    {{ $result = $result | append . }}
+  {{ end }}
+{{ end }}
+{{ range $key, $project := $projects }}
+  {{ if not (in $order $key) }}
+    {{ $result = $result | append $project }}
+  {{ end }}
+{{ end }}
+{{ return $result }}

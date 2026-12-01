@@ -1,4 +1,5 @@
-@import "tailwindcss";
+@import "tailwindcss" source(none); /* disable auto-detection: it scans static/ (Vite outDir) and causes a watch loop */
+@source "../src";
 @plugin "@tailwindcss/typography"; /* `prose` class for Markdown bodies */
 
 /* Scan the Hugo theme and content for class names */

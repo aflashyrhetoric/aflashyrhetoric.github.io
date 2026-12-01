@@ -12,17 +12,14 @@
 
   <body>
     <main class="mx-auto max-w-3xl space-y-6 p-4">
-      {{/* {{ partial "debug/template-label" "projects/single.html → <main>" }}
-      */}}
+      {{/*  {{ partial "debug/template-label" "projects/single.html → <main>" }}  */}}
       {{ partial "modules/header-dev" . }}
 
-
-      <div class="page-project-single space-y-6">
+      <div class="space-y-6 pt-6">
         {{ range hugo.Data.projects }}
           {{ if eq (lower .name) (lower $.Title) }}
-            <section class="project-single__hero border border-neutral-300 p-4">
-              {{/* {{ partial "debug/template-label" "projects/single.html — header (from the matching data/projects/*.toml)" }}
-              */}}
+            <section class="project-single__hero">
+              {{/*  {{ partial "debug/template-label" "projects/single.html — header (from the matching data/projects/*.toml)" }}  */}}
               <img
                 class="project-box__list-image mb-3 h-auto w-32"
                 src="{{ .thumbnail }}"
@@ -37,17 +34,16 @@
             </section>
 
             <section
-              class="project-single__about-container border border-neutral-300 p-4"
+              class="project-single__about-container"
             >
-              {{/* {{ partial "debug/template-label" "projects/single.html — body (content/projects/*.md)" }}
-              */}}
+              {{/*  {{ partial "debug/template-label" "projects/single.html — body (content/projects/*.md)" }}  */}}
               <div
                 class="project-single__about-text prose prose-neutral max-w-none"
               >
                 {{ $.Content }}
               </div>
               <a
-                class="btn btn--accent mt-6 inline-block border border-neutral-400 px-3 py-1 underline hover:bg-neutral-100"
+                class="btn btn--accent mt-6 inline-block px-3 py-1 underline hover:bg-neutral-100"
                 href="/projects/"
                 >Return To Projects</a
               >
