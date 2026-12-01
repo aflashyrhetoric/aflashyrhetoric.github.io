@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+  <head>
     <!-- Google Tag Manager -->
     <script>
       (function(w, d, s, l, i) {
@@ -17,11 +18,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
    
-    {{/*  Webpack  */}}
-    <link rel="stylesheet" type="text/css" href="css/styles.css" />
-
-    {{/*  Tailwind  */}}
-    <link href="/css/tailwind.css" rel="stylesheet"> 
+    {{/*  Built by Vite (Tailwind) from src/input.css  */}}
+    <link rel="stylesheet" type="text/css" href="/css/styles.css" />
     <link rel="shortcut icon" type="image/png" href="/favicon.ico" />
     <meta property="og:title" content="Kevin Oh | FE Engineer" />
     <meta property="og:type" content="website" />
@@ -45,13 +43,13 @@
       ></iframe
     ></noscript>
     <!-- End Google Tag Manager (noscript) -->
-    {{/* <a class="js_color-button">👁👅👁</a> */}}
-    <a class="js_color-button">👁👅👁</a>
+    <a class="js_color-button border-rainbow fixed bottom-[30px] left-[30px] z-10 hidden h-[30px] min-w-[79px] cursor-pointer select-none items-center justify-center font-bold uppercase transition-all duration-200 hover:-rotate-10 hover:tracking-[3px] lg:flex">👁👅👁</a>
 
-    <main class="main">
+    <main class="main mx-auto max-w-3xl space-y-6 p-4">
+      {{ partial "debug/template-label" "index.html → <main>" }}
       {{ partial "pages/home" . }}
     </main>
 
-    {{ partial "modules/footer-dev" }}
-  </body>
-</html>
+    {{ partial "modules/footer-dev" . }}
+{{- /* footer-dev closes </body> and </html> */ -}}
+

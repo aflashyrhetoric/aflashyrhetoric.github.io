@@ -1,13 +1,18 @@
+# OS / editor
 .DS_Store
+.idea/
+.vscode/
+
+# Dependencies
 node_modules/
-vim-*/
-ctrlp.vim/
-delimitmate/
-nerdtree/
-vCoolor.vim/
-Vundle.vim/
-emmet-vim/
-nerd*/
-nerdcommenter/
+
+# Hugo output (public/ is a git worktree of the `main` branch, see deploy.sh)
 public/
-tumblr/
+resources/_gen/
+.hugo_build.lock
+
+# Vite build output written into static/ (generated, never edit by hand)
+static/js/
+static/css/
+static/assets/
+static/.vite/

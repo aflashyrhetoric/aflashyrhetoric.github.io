@@ -1,6 +1,7 @@
-<footer class="footer">
+<footer class="footer relative mx-auto mt-6 max-w-3xl border border-neutral-300 p-4 pt-10">
+  {{ partial "debug/template-label" "partials/modules/footer-dev.html" }}
 
-  <div class="footer__left">
+  <div class="footer__left [&_a]:mr-3 [&_a]:underline">
 
     {{ "[youtube](https://www.youtube.com/channel/UCPxokqPdoBn5Ivb0C57S4MA) [twitter](https://twitter.com/aflashyrhetoric) | [github](https://github.com/aflashyrhetoric)" | markdownify }}
   </div>
@@ -8,7 +9,7 @@
   {{/*  <div class="footer__right">
     {{ ":fire:" | emojify }}
   </div>  */}}
-  <div class="highlight-bar">
+  <div class="highlight-bar absolute inset-x-0 top-0 h-[25px] bg-linear-to-br from-[#d63bff] via-[#6b0cd8] to-[#6687ff] bg-size-[300%_300%] font-bold text-white opacity-0 animate-gradient">
     <marquee behavior="alternate" direction="" scrollamount="14">welcome to my site</marquee>
   </div>
 </footer>

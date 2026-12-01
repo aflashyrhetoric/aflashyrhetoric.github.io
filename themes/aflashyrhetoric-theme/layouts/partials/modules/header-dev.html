@@ -1,15 +1,17 @@
 {{ if eq .Title "Projects" -}}
-<header class="header -no-margin-bottom">
+<header class="header -no-margin-bottom border border-neutral-300 p-4">
+  {{ partial "debug/template-label" "partials/modules/header-dev.html" }}
 {{ else -}}
-<header class="header">
+<header class="header border border-neutral-300 p-4">
+  {{ partial "debug/template-label" "partials/modules/header-dev.html" }}
 {{ end -}}
-  <nav class="navbar -full-width">
+  <nav class="navbar -full-width flex items-center gap-6">
 
     <a href="/" class="navbar__name">🍙</a>
-    <ul class="navbar__list">
-      <li class="navbar__list-item"><a href="/about" class="navbar__list-link">about</a></li>
-      <li class="navbar__list-item"><a href="/projects" class="navbar__list-link">projects</a></li>
-      <li class="navbar__list-item"><a href="/posts" class="navbar__list-link">blog</a></li>
+    <ul class="navbar__list flex gap-4">
+      <li class="navbar__list-item"><a href="/about" class="navbar__list-link underline">about</a></li>
+      <li class="navbar__list-item"><a href="/projects" class="navbar__list-link underline">projects</a></li>
+      <li class="navbar__list-item"><a href="/posts" class="navbar__list-link underline">blog</a></li>
       {{/*  <li class="navbar__list-item"><a href="https://github.com/aflashyrhetoric" class="navbar__list-link">github</a></li>  */}}
     </ul>
   </nav>

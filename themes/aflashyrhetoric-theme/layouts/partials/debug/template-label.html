@@ -1,0 +1,9 @@
+{{- /*
+  Dev-only label naming the template/partial that rendered a section.
+  Usage: {{ partial "debug/template-label" "partials/pages/home.html" }}
+  Shown only under `hugo server` (yarn dev); never in a production build.
+  To show it everywhere, delete the `if` / `end` lines.
+*/ -}}
+{{- if hugo.IsServer -}}
+<p class="mb-2 font-mono text-xs text-fuchsia-700">↳ {{ . }}</p>
+{{- end -}}

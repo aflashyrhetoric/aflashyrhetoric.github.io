@@ -3,7 +3,7 @@ title = "Untitled Platformer"
 project = "untitled-platformer"
 +++
 
-{{< youtube v=keM_yDiKF-c >}}
+{{< youtube id="keM_yDiKF-c" >}}
 
 Games are the art, music, dialog, and interactivity. I've always wanted to see what I would be able to produce.
 

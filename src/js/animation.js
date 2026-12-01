@@ -1,6 +1,6 @@
 import anime from "animejs/lib/anime.es.js";
 
-import { colorizeAll, randomColor } from "./colorize";
+import { colorizeAll, randomColor } from "./colorize.js";
 
 const headings = [
   document.querySelector(".upper-text__header"),
@@ -42,7 +42,10 @@ document.addEventListener("DOMContentLoaded", function(event) {
     // increase delay by 100ms for each elements.
   });
 
+  // Everything below animates the homepage hero; skip on other pages.
   const boxRef = document.querySelector("#hero");
+  if (!boxRef) return;
+
   const box = {
     bg: boxRef.querySelector("#bg"),
     top: boxRef.querySelector("#topbar"),

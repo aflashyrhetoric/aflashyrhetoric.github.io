@@ -13,22 +13,23 @@
   <title>{{ .Title }}</title>
 </head>
 
-<body class="page-post-single">
+  <body class="page-post-single">
+    <main class="mx-auto max-w-3xl space-y-6 p-4">
+      {{ partial "debug/template-label" "posts/single.html → <main>" }}
+      {{ partial "modules/header-dev" . }}
 
-{{ partial "modules/header-dev" . }}
+      <article class="post-single border border-neutral-300 p-4">
+        {{ partial "debug/template-label" "posts/single.html — post" }}
+        <header class="post-single__heading-wrapper mb-4">
+          <h1 class="post-single__heading text-3xl font-bold">{{ .Title }}</h1>
+          <h3 class="post-single__subheading text-neutral-600">by Kevin Oh</h3>
+        </header>
+        <div class="post-single__content-wrapper prose prose-neutral max-w-none">
+          {{ .Content }}
+        </div>
+        <a class="btn btn--accent mt-6 inline-block border border-neutral-400 px-3 py-1 underline hover:bg-neutral-100" href="/posts">View All Posts</a>
+      </article>
+    </main>
 
-<div class="post-single">
-  <div class="post-single__heading-wrapper">
-    <h1 class="post-single__heading">{{ .Title }}</h1>
-    <h3 class="post-single__subheading">by Kevin Oh</h3>
-  </div>
-
-  <div class="post-single__content-wrapper">
-    {{ .Content }}
-    <a class="btn btn--accent" href="/posts">View All Posts</a>
-  </div>
-
-</div>
-
-
-{{ partial "modules/footer-dev" }}
+    {{ partial "modules/footer-dev" . }}
+{{- /* footer-dev closes </body> and </html> */ -}}

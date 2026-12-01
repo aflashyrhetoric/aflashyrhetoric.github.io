@@ -10,23 +10,19 @@
     <title>{{ .Title }}</title>
   </head>
 
-  {{ partial "modules/header-dev" . }}
+  <body>
+    <main class="mx-auto max-w-3xl space-y-6 p-4">
+      {{ partial "debug/template-label" "section/about.html → <main>" }}
+      {{ partial "modules/header-dev" . }}
 
-
-  <div class="section__container">
-    <div class="section__inner -wide">
-      {{/* <div class="section__label -post">
-        <h2 class="section__label-text">bio</h2>
+      <section class="section__container border border-neutral-300 p-4">
+        {{ partial "debug/template-label" "section/about.html — content (content/about/_index.md)" }}
+        <div class="section__content prose prose-neutral max-w-none">
+          <h1>Hello there!</h1>
+          {{ .Content }}
         </div>
-      */}}
+      </section>
+    </main>
 
-
-      <div class="section__content">
-        <h1>Hello there!</h1>
-        {{ .Content }}
-      </div>
-    </div>
-  </div>
-
-  {{ partial "modules/footer-dev" }}
-</html>
+    {{ partial "modules/footer-dev" . }}
+{{- /* footer-dev closes </body> and </html> */ -}}

@@ -1,4 +1,4 @@
-let hljs = require('highlight.js')
+import hljs from 'highlight.js'
 
 hljs.configure({
   languages: [

@@ -20,22 +20,23 @@
   </head>
 
   <body class="page-post-single">
-    {{ partial "modules/header-dev" . }}
+    <main class="mx-auto max-w-3xl space-y-6 p-4">
+      {{ partial "debug/template-label" "scrawls/single.html → <main>" }}
+      {{ partial "modules/header-dev" . }}
 
-    <div class="post-single">
-      <div class="post-single__heading-wrapper">
-        <h1 class="post-single__heading">{{ .Title }}</h1>
-        <h3 class="post-single__subheading">by Kevin Oh</h3>
-      </div>
+      <article class="post-single border border-neutral-300 p-4">
+        {{ partial "debug/template-label" "scrawls/single.html — scrawl" }}
+        <header class="post-single__heading-wrapper mb-4">
+          <h1 class="post-single__heading text-3xl font-bold">{{ .Title }}</h1>
+          <h3 class="post-single__subheading text-neutral-600">by Kevin Oh</h3>
+        </header>
+        <div class="post-single__content-wrapper prose prose-neutral max-w-none">
+          {{ .Content }}
+        </div>
+        <hr class="my-6 border-neutral-300" />
+        <a class="btn btn--accent inline-block border border-neutral-400 px-3 py-1 underline hover:bg-neutral-100" href="/scrawls">View All Posts</a>
+      </article>
+    </main>
 
-      <div class="post-single__content-wrapper">
-        {{ .Content }}
-
-        <hr />
-        <a class="btn btn--accent" href="/scrawls">View All Posts</a>
-      </div>
-    </div>
-
-    {{ partial "modules/footer-dev" }}
-  </body>
-</html>
+    {{ partial "modules/footer-dev" . }}
+{{- /* footer-dev closes </body> and </html> */ -}}

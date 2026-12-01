@@ -1,19 +1,22 @@
 {{ partial "modules/header-dev" . }}
 
+{{ partial "debug/template-label" "partials/pages/home.html" }}
 
-<div class="hero__container">
+
+<div class="hero__container border border-neutral-300 p-4">
+  {{ partial "debug/template-label" "partials/pages/home.html — hero (box: partials/components/app-logo.html)" }}
   <div class="hero__inner">
-    <div class="hero__right">
-      <div class="upper-text__wrapper">
+    <div class="hero__right text-center">
+      <div class="upper-text__wrapper relative isolate mx-auto mb-6 flex h-[120px] w-[250px] max-w-[80vw] cursor-pointer select-none flex-col items-center justify-center text-[#3a3a3a] transition-[transform,background-color] duration-300 hover:skew-x-10 sm:mb-10 sm:h-36 sm:w-[300px]">
         {{ partial "components/app-logo" . }}
 
 
-        <h1 class="upper-text__header">kevin oh</h1>
-        <h2 class="upper-text__subheader">> @aflashyrhetoric</h2>
+        <h1 class="upper-text__header mb-0 text-4xl font-bold uppercase opacity-0">kevin oh</h1>
+        <h2 class="upper-text__subheader text-base opacity-0">> @aflashyrhetoric</h2>
       </div>
 
-      <div class="lower-text__wrapper">
-        <p class="lower-text__text">
+      <div class="lower-text__wrapper opacity-0">
+        <p class="lower-text__text [&_a]:underline">
           software engineer <br />
           <br /><br />
           ex:
@@ -27,22 +30,23 @@
   </div>
 </div>
 
-<div class="section__container -invisible-on-load">
+<div class="section__container border border-neutral-300 p-4 opacity-0">
+  {{ partial "debug/template-label" "partials/pages/home.html — posts list" }}
   <div class="section__inner -regular">
     <div class="section__projects">
-      <ul class="project-box__list">
+      <ul class="project-box__list divide-y divide-neutral-200">
         <!-- Iterate over all pages, for which the section is posts -->
-        {{ range $el, $val := where .Site.AllPages "Section" "posts" }}
+        {{ range $el, $val := where .Site.Pages "Section" "posts" }}
           {{ if ne
             $val.Title "posts"
           }}
             <!-- skip the first one, because it's a link to all -->
-            <li class="project-box__list-post">
-              <a class="inner-link" href="{{ .RelPermalink }}">
-                <span class="post-heading" href="{{ .RelPermalink }}">
+            <li class="project-box__list-post py-3">
+              <a class="inner-link block hover:bg-neutral-100" href="{{ .RelPermalink }}">
+                <span class="post-heading block font-bold underline">
                   {{ .Title }}
                 </span>
-                <span class="post-excerpt">
+                <span class="post-excerpt mt-1 block text-sm text-neutral-600">
                   <!-- Will use 'summary' if defined in the front matter, otherwise
             will generate a 70 word summary -->
                   {{ $val.Summary }}
@@ -55,17 +59,18 @@
     </div>
   </div>
 </div>
-<div class="section__container">
+<div class="section__container border border-neutral-300 p-4">
+  {{ partial "debug/template-label" "partials/pages/home.html — projects (data/projects/*.toml)" }}
   <div class="section__inner -thin">
     <div class="section__projects">
-      <h2 style="text-align: center;">projects</h2>
-      <ul class="project-box__list -projects">
-        {{ range .Site.Data.projects }}
+      <h2 class="mb-3 text-xl font-bold">projects</h2>
+      <ul class="project-box__list -projects grid grid-cols-2 gap-4 sm:grid-cols-3">
+        {{ range hugo.Data.projects }}
           {{ if not .archived }}
-            <li class="project-box__list-item">
+            <li class="project-box__list-item border border-neutral-200 p-2">
               <a target="_blank" href="/projects/{{ .filename }} ">
                 <img
-                  class="project-box__list-image"
+                  class="project-box__list-image h-auto w-full"
                   src="{{ .thumbnail }}"
                   srcset="{{ .thumbnail2 }} 2x"
                 />

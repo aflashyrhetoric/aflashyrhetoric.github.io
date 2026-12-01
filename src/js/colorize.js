@@ -1,4 +1,4 @@
-const hsl = require("hsl-to-hex"); // import the script
+import hsl from "hsl-to-hex";
 
 const hero = document.querySelector(".upper-text__wrapper");
 const button = document.querySelector(".js_color-button");
@@ -12,18 +12,20 @@ export function colorizeAll() {
   const c2 = randomColor();
   document.body.style.background = `linear-gradient(to bottom right, ${c}, ${c2})`;
   // button.style.borderImage = `linear-gradient(to bottom right, ${c} 0%, ${c2} 25%, ${randomColor()} 50%, ${randomColor()} 75%, ${randomColor()} 100%)`
-  hero.style.backgroundColor = c;
-  button.style.color = c;
-  highlightBar.style.opacity = 1;
+  if (hero) hero.style.backgroundColor = c;
+  if (button) button.style.color = c;
+  if (highlightBar) highlightBar.style.opacity = 1;
 }
 
 const c = randomColor();
 // document.body.style.backgroundColor = c
 // hero.style.backgroundColor = c
-button.style.color = c;
-
-hero.addEventListener("click", colorizeAll);
-button.addEventListener("click", colorizeAll);
+// The hero and color button only exist on the homepage.
+if (button) {
+  button.style.color = c;
+  button.addEventListener("click", colorizeAll);
+}
+if (hero) hero.addEventListener("click", colorizeAll);
 
 // fills.forEach((f) => {
 //   const c = randomColor()

@@ -10,29 +10,32 @@
   <title>{{ .Title }}</title>
 </head>
 
-{{ partial "modules/header-dev" . }}
+  <body>
+    <main class="mx-auto max-w-3xl space-y-6 p-4">
+      {{ partial "debug/template-label" "projects/single.html → <main>" }}
+      {{ partial "modules/header-dev" . }}
 
-<div class="page-project-single">
-  <div class="project-single__hero">
-    {{ range $.Site.Data.projects }}
-    {{ if eq (lower .name) (lower $.Title) }}
-    <img class="project-box__list-image" src="{{ .thumbnail }}" srcset="{{ .thumbnail2 }} 2x">
-    <h1 class="project-single__heading">{{ .name }}</h1>
-    <h2 class="project-single__subheading">{{ .tagline }}</h2>
-  </div>
+      <div class="page-project-single space-y-6">
+        {{ range hugo.Data.projects }}
+          {{ if eq (lower .name) (lower $.Title) }}
+            <section class="project-single__hero border border-neutral-300 p-4">
+              {{ partial "debug/template-label" "projects/single.html — header (from the matching data/projects/*.toml)" }}
+              <img class="project-box__list-image mb-3 h-auto w-32" src="{{ .thumbnail }}" srcset="{{ .thumbnail2 }} 2x" />
+              <h1 class="project-single__heading text-3xl font-bold">{{ .name }}</h1>
+              <h2 class="project-single__subheading text-neutral-600">{{ .tagline }}</h2>
+            </section>
 
-  <div class="project-single__about-container">
-    <div class="project-single__about-text">
-      {{ $.Content }}
-      <hr>
-      <a class="btn btn--accent" href="/projects/">Return To Projects</a>
-    </div>
-  </div>
+            <section class="project-single__about-container border border-neutral-300 p-4">
+              {{ partial "debug/template-label" "projects/single.html — body (content/projects/*.md)" }}
+              <div class="project-single__about-text prose prose-neutral max-w-none">
+                {{ $.Content }}
+              </div>
+              <a class="btn btn--accent mt-6 inline-block border border-neutral-400 px-3 py-1 underline hover:bg-neutral-100" href="/projects/">Return To Projects</a>
+            </section>
+          {{ end }}
+        {{ end }}
+      </div>
+    </main>
 
-  {{ end }}
-  {{ end }}
-
-
-</div>
-
-{{ partial "modules/footer-dev" }}
+    {{ partial "modules/footer-dev" . }}
+{{- /* footer-dev closes </body> and </html> */ -}}

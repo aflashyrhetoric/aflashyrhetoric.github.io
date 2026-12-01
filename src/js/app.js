@@ -1,5 +1,5 @@
 // app.js
 
-require('./animation')
-require('./colorize')
-require('./enable-highlight')
+import './animation.js'
+import './colorize.js'
+import './enable-highlight.js'

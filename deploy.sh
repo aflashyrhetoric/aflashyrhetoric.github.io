@@ -1,40 +1,38 @@
-#!/bin/sh
+#!/usr/bin/env bash
+# Builds the site and publishes public/ to the `main` branch (GitHub Pages).
+#
+# public/ is a git worktree checked out on `main`. Source lives on develop;
+# only built output is ever committed to main.
+set -euo pipefail
+cd "$(dirname "$0")"
 
-echo "*** Deployment has been scheduled."
-
-if [[ $(git status -s) ]]
-then
-    echo "*** The working directory is dirty. Please commit any pending changes."
-    exit 1;
+if [[ -n $(git status --porcelain) ]]; then
+  echo "*** Working directory is dirty. Commit or stash changes first."
+  exit 1
 fi
 
-echo "*** Deleting old publication"
-rm -rf public
-mkdir public
+echo "*** Preparing public/ as a worktree of origin/main"
+git fetch origin main
+git worktree remove --force public 2>/dev/null || rm -rf public
 git worktree prune
-rm -rf .git/worktrees/public/
-
-echo "*** Checking out master branch into public"
 git worktree add -B main public origin/main
 
-echo "*** Removing existing files"
-rm -rf public/*
+echo "*** Clearing old build output (keeping public/.git)"
+find public -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
 
-echo "*** Running yarn build"
-npx tailwindcss -i ./src/input.css -o ./dist/output.css 
+echo "*** Building"
+yarn install --frozen-lockfile
 yarn build
 
-echo "*** Adding CNAME"
+echo kevinoh.me > public/CNAME
+touch public/.nojekyll  # serve files as-is, skip GitHub's Jekyll step
+
+echo "*** Publishing to main"
 cd public
-echo kevinoh.me >> CNAME
-
-echo "*** Updating main branch with new output"
-git add -A && git commit -m "Publishing to main (publish.sh)"
-git push
-
-
-echo "*** Cleaning build files "
-cd ..
-git add -A && git commit -m "Post-deploy commit of static files"
-git push
-
+git add -A
+if git diff --cached --quiet; then
+  echo "*** No changes to publish."
+else
+  git commit -m "Publish $(date -u +%Y-%m-%dT%H:%MZ) from $(git -C .. rev-parse --short HEAD)"
+  git push origin main
+fi
