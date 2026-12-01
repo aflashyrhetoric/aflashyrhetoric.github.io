@@ -1,0 +1,16 @@
+{{- /*
+  One row in a homepage list: title + one-line muted description.
+  Usage:
+    {{ partial "home/list-item.html" (dict "href" .RelPermalink "title" .Title "description" "...") }}
+  Optional: "external" true → opens in a new tab.
+*/ -}}
+<li>
+  <a
+    href="{{ .href }}"
+    {{ if .external }}target="_blank" rel="noopener"{{ end }}
+    class="-mx-4 flex flex-col rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
+  >
+    <span class="text-ink">{{ .title }}</span>
+    {{ with .description }}<span class="text-ink-muted">{{ . }}</span>{{ end }}
+  </a>
+</li>

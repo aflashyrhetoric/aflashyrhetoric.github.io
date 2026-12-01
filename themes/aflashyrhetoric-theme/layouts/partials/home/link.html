@@ -1,0 +1,10 @@
+{{- /*
+  Subtle inline text link for homepage prose.
+  Usage: {{ partial "home/link.html" (dict "href" "https://…" "text" "GitHub" "external" true) }}
+*/ -}}
+<a
+  href="{{ .href }}"
+  {{- if .external }} target="_blank" rel="noopener"{{ end }}
+  class="text-ink-muted underline decoration-line underline-offset-2 transition-colors hover:text-ink hover:decoration-ink-muted"
+>{{ .text }}</a>
+{{- /* no trailing whitespace, so punctuation can sit right after the link */ -}}

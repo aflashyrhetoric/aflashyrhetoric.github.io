@@ -1,9 +1,9 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <!-- Google Tag Manager -->
     <script>
-      (function(w, d, s, l, i) {
+      (function (w, d, s, l, i) {
         w[l] = w[l] || [];
         w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
         var f = d.getElementsByTagName(s)[0],
@@ -17,8 +17,8 @@
     <!-- End Google Tag Manager -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-   
-    {{/*  Built by Vite (Tailwind) from src/input.css  */}}
+
+    {{/* Built by Vite (Tailwind) from src/input.css */}}
     <link rel="stylesheet" type="text/css" href="/css/styles.css" />
     <link rel="shortcut icon" type="image/png" href="/favicon.ico" />
     <meta property="og:title" content="Kevin Oh | FE Engineer" />
@@ -27,12 +27,17 @@
     <meta property="og:image" content="https://kevinoh.me/img/og.png" />
     <meta property="fb:app_id" content="126086191274356" />
 
-    <link rel="preconnect" href="https://fonts.bunny.net">
-    <link href="https://fonts.bunny.net/css?family=figtree:400,500,600,700,800&display=swap" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.bunny.net" />
+    <link
+      href="https://fonts.bunny.net/css?family=inter:400,500,600&display=swap"
+      rel="stylesheet"
+    />
 
     <title>{{ .Title }}</title>
   </head>
-  <body>
+  <body
+    class="bg-paper font-sans text-[15px] leading-relaxed text-ink antialiased"
+  >
     <!-- Google Tag Manager (noscript) -->
     <noscript
       ><iframe
@@ -43,13 +48,19 @@
       ></iframe
     ></noscript>
     <!-- End Google Tag Manager (noscript) -->
-    <a class="js_color-button border-rainbow fixed bottom-[30px] left-[30px] z-10 hidden h-[30px] min-w-[79px] cursor-pointer select-none items-center justify-center font-bold uppercase transition-all duration-200 hover:-rotate-10 hover:tracking-[3px] lg:flex">👁👅👁</a>
+    <a
+      class="js_color-button border-rainbow fixed bottom-[30px] left-[30px] z-10 hidden h-[30px] min-w-[79px] cursor-pointer select-none items-center justify-center font-bold uppercase transition-all duration-200 hover:-rotate-10 hover:tracking-[3px] lg:flex"
+      >👁👅👁</a
+    >
 
-    <main class="main mx-auto max-w-3xl space-y-6 p-4">
-      {{ partial "debug/template-label" "index.html → <main>" }}
+    <main class="main mx-auto max-w-[692px] px-6 py-12 pb-32 sm:py-32">
+      {{/* {{ partial "debug/template-label" "index.html → <main>" }} */}}
       {{ partial "pages/home" . }}
     </main>
 
-    {{ partial "modules/footer-dev" . }}
-{{- /* footer-dev closes </body> and </html> */ -}}
-
+    {{/* The homepage skips header-dev/footer-dev (other pages still use them)
+      and includes the site JS directly.
+    */}}
+    {{ partial "scripts.html" . }}
+  </body>
+</html>

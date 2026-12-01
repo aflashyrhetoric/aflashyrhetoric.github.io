@@ -1,7 +1,7 @@
 <!-- Page for a single web post in the posts/ dir -->
 
 <!-- Include head tag manually -->
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -15,6 +15,7 @@
       {{ partial "debug/template-label" "section/about.html → <main>" }}
       {{ partial "modules/header-dev" . }}
 
+
       <section class="section__container border border-neutral-300 p-4">
         {{ partial "debug/template-label" "section/about.html — content (content/about/_index.md)" }}
         <div class="section__content prose prose-neutral max-w-none">
@@ -25,4 +26,6 @@
     </main>
 
     {{ partial "modules/footer-dev" . }}
-{{- /* footer-dev closes </body> and </html> */ -}}
+    {{- /* footer-dev closes </body> and </html> */ -}}
+  </body>
+</html>

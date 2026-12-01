@@ -1,6 +1,6 @@
 <!-- Page for a single web post in the posts/ dir -->
 
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -11,23 +11,45 @@
 
   <body>
     <main class="mx-auto max-w-3xl space-y-6 p-4">
-      {{ partial "debug/template-label" "projects/list.html → <main>" }}
+      {{/* {{ partial "debug/template-label" "projects/list.html → <main>" }}
+      */}}
       {{ partial "modules/header-dev" . }}
 
+
       <section class="page-projects border border-neutral-300 p-4">
-        {{ partial "debug/template-label" "projects/list.html — active projects (data/projects/*.toml, archived = false)" }}
-        <h1 class="page-projects__heading mb-3 text-2xl font-bold">active projects {{ ":ramen:" | emojify }}</h1>
+        {{/* {{ partial "debug/template-label" "projects/list.html — active projects (data/projects/*.toml, archived = false)" }}
+        */}}
+        <h1 class="page-projects__heading mb-3 text-2xl font-bold">
+          active projects {{ ":ramen:" | emojify }}
+        </h1>
         <div class="project__container space-y-3">
           {{ range hugo.Data.projects }}
-            {{ if and (not .archived) (not .hidden) }}
-              <div class="project__card flex gap-4 border border-neutral-200 p-3">
-                <a class="project__image w-24 shrink-0" href="/projects/{{ .filename }}">
-                  <img class="h-auto w-full{{ if .hasCircularLogo }} -circle-logo rounded-full{{ end }}" src="{{ .thumbnail }}" srcset="{{ .thumbnail2 }} 2x" />
+            {{ if and (not .archived) (not .hidden) (not .founder) }}
+              <div
+                class="project__card flex gap-4 border border-neutral-200 p-3"
+              >
+                <a
+                  class="project__image w-24 shrink-0"
+                  href="/projects/{{ .filename }}"
+                >
+                  <img
+                    class="h-auto w-full{{ if .hasCircularLogo }}
+                      -circle-logo rounded-full
+                    {{ end }}"
+                    src="{{ .thumbnail }}"
+                    srcset="{{ .thumbnail2 }} 2x"
+                  />
                 </a>
                 <div class="project__right">
                   <h3 class="project__title font-bold">{{ .name }}</h3>
-                  <p class="project__description text-sm text-neutral-700">{{ .description }}</p>
-                  <a href="/projects/{{ .filename }}" class="project__learn-more btn btn--primary mt-2 inline-block border border-neutral-400 px-3 py-1 underline hover:bg-neutral-100 text-sm">Learn More</a>
+                  <p class="project__description text-sm text-neutral-700">
+                    {{ .description }}
+                  </p>
+                  <a
+                    href="/projects/{{ .filename }}"
+                    class="project__learn-more btn btn--primary mt-2 inline-block border border-neutral-400 px-3 py-1 underline hover:bg-neutral-100 text-sm"
+                    >Learn More</a
+                  >
                 </div>
               </div>
             {{ end }}
@@ -37,7 +59,9 @@
 
       <section class="page-projects border border-neutral-300 p-4">
         {{ partial "debug/template-label" "projects/list.html — inactive projects (archived = true)" }}
-        <h1 class="page-projects__heading text-2xl font-bold">inactive projects</h1>
+        <h1 class="page-projects__heading text-2xl font-bold">
+          inactive projects
+        </h1>
         <p class="mb-3 text-neutral-600">
           inactive projects that have since been sunset, paused, abandoned, or
           thrown into an incinerator because they displeased me
@@ -45,15 +69,32 @@
         </p>
         <div class="project__container space-y-3">
           {{ range hugo.Data.projects }}
-            {{ if and .archived (not .hidden) }}
-              <div class="project__card flex gap-4 border border-neutral-200 p-3">
-                <a class="project__image w-24 shrink-0" href="/projects/{{ .filename }}">
-                  <img class="h-auto w-full{{ if .hasCircularLogo }} -circle-logo rounded-full{{ end }}" src="{{ .thumbnail }}" srcset="{{ .thumbnail2 }} 2x" />
+            {{ if and .archived (not .hidden) (not .founder) }}
+              <div
+                class="project__card flex gap-4 border border-neutral-200 p-3"
+              >
+                <a
+                  class="project__image w-24 shrink-0"
+                  href="/projects/{{ .filename }}"
+                >
+                  <img
+                    class="h-auto w-full{{ if .hasCircularLogo }}
+                      -circle-logo rounded-full
+                    {{ end }}"
+                    src="{{ .thumbnail }}"
+                    srcset="{{ .thumbnail2 }} 2x"
+                  />
                 </a>
                 <div class="project__right">
                   <h3 class="project__title font-bold">{{ .name }}</h3>
-                  <p class="project__description text-sm text-neutral-700">{{ .description }}</p>
-                  <a href="/projects/{{ .filename }}" class="project__learn-more btn btn--primary mt-2 inline-block border border-neutral-400 px-3 py-1 underline hover:bg-neutral-100 text-sm">Learn More</a>
+                  <p class="project__description text-sm text-neutral-700">
+                    {{ .description }}
+                  </p>
+                  <a
+                    href="/projects/{{ .filename }}"
+                    class="project__learn-more btn btn--primary mt-2 inline-block border border-neutral-400 px-3 py-1 underline hover:bg-neutral-100 text-sm"
+                    >Learn More</a
+                  >
                 </div>
               </div>
             {{ end }}
@@ -63,4 +104,6 @@
     </main>
 
     {{ partial "modules/footer-dev" . }}
-{{- /* footer-dev closes </body> and </html> */ -}}
+    {{- /* footer-dev closes </body> and </html> */ -}}
+  </body>
+</html>

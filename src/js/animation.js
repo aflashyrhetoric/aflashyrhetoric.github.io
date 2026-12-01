@@ -10,37 +10,7 @@ const heroRef = document.querySelector(".upper-text__wrapper");
 const c = randomColor();
 
 document.addEventListener("DOMContentLoaded", function(event) {
-  const shared = {
-    translateX: [-15, 0],
-    opacity: [0, 1],
-    easing: "spring"
-  };
-  anime({
-    ...shared,
-    targets: ".section__container",
-    delay: anime.stagger(100, {
-      from: "first"
-    })
-    // increase delay by 100ms for each elements.
-  });
-
-  anime({
-    targets: ".navbar__list-link",
-    ...shared,
-    delay: anime.stagger(100, {
-      from: "first"
-    })
-    // increase delay by 100ms for each elements.
-  });
-
-  anime({
-    targets: ".project-box__list-post",
-    ...shared,
-    delay: anime.stagger(80, {
-      from: "first"
-    })
-    // increase delay by 100ms for each elements.
-  });
+  // Section / list fade-ins removed for now; only the hero logo animates.
 
   // Everything below animates the homepage hero; skip on other pages.
   const boxRef = document.querySelector("#hero");

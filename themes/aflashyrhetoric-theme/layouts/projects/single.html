@@ -1,36 +1,56 @@
 <!-- Page for a single web post in the posts/ dir -->
 
 <!-- Include head tag manually -->
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" type="text/css" href="/css/styles.css">
-  <title>{{ .Title }}</title>
-</head>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" type="text/css" href="/css/styles.css" />
+    <title>{{ .Title }}</title>
+  </head>
 
   <body>
     <main class="mx-auto max-w-3xl space-y-6 p-4">
-      {{ partial "debug/template-label" "projects/single.html → <main>" }}
+      {{/* {{ partial "debug/template-label" "projects/single.html → <main>" }}
+      */}}
       {{ partial "modules/header-dev" . }}
+
 
       <div class="page-project-single space-y-6">
         {{ range hugo.Data.projects }}
           {{ if eq (lower .name) (lower $.Title) }}
             <section class="project-single__hero border border-neutral-300 p-4">
-              {{ partial "debug/template-label" "projects/single.html — header (from the matching data/projects/*.toml)" }}
-              <img class="project-box__list-image mb-3 h-auto w-32" src="{{ .thumbnail }}" srcset="{{ .thumbnail2 }} 2x" />
-              <h1 class="project-single__heading text-3xl font-bold">{{ .name }}</h1>
-              <h2 class="project-single__subheading text-neutral-600">{{ .tagline }}</h2>
+              {{/* {{ partial "debug/template-label" "projects/single.html — header (from the matching data/projects/*.toml)" }}
+              */}}
+              <img
+                class="project-box__list-image mb-3 h-auto w-32"
+                src="{{ .thumbnail }}"
+                srcset="{{ .thumbnail2 }} 2x"
+              />
+              <h1 class="project-single__heading text-3xl font-bold">
+                {{ .name }}
+              </h1>
+              <h2 class="project-single__subheading text-neutral-600">
+                {{ .tagline }}
+              </h2>
             </section>
 
-            <section class="project-single__about-container border border-neutral-300 p-4">
-              {{ partial "debug/template-label" "projects/single.html — body (content/projects/*.md)" }}
-              <div class="project-single__about-text prose prose-neutral max-w-none">
+            <section
+              class="project-single__about-container border border-neutral-300 p-4"
+            >
+              {{/* {{ partial "debug/template-label" "projects/single.html — body (content/projects/*.md)" }}
+              */}}
+              <div
+                class="project-single__about-text prose prose-neutral max-w-none"
+              >
                 {{ $.Content }}
               </div>
-              <a class="btn btn--accent mt-6 inline-block border border-neutral-400 px-3 py-1 underline hover:bg-neutral-100" href="/projects/">Return To Projects</a>
+              <a
+                class="btn btn--accent mt-6 inline-block border border-neutral-400 px-3 py-1 underline hover:bg-neutral-100"
+                href="/projects/"
+                >Return To Projects</a
+              >
             </section>
           {{ end }}
         {{ end }}
@@ -38,4 +58,6 @@
     </main>
 
     {{ partial "modules/footer-dev" . }}
-{{- /* footer-dev closes </body> and </html> */ -}}
+    {{- /* footer-dev closes </body> and </html> */ -}}
+  </body>
+</html>

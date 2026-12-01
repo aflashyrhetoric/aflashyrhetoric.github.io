@@ -1,84 +1,89 @@
-{{ partial "modules/header-dev" . }}
-
-{{ partial "debug/template-label" "partials/pages/home.html" }}
-
-
-<div class="hero__container border border-neutral-300 p-4">
-  {{ partial "debug/template-label" "partials/pages/home.html — hero (box: partials/components/app-logo.html)" }}
-  <div class="hero__inner">
-    <div class="hero__right text-center">
-      <div class="upper-text__wrapper relative isolate mx-auto mb-6 flex h-[120px] w-[250px] max-w-[80vw] cursor-pointer select-none flex-col items-center justify-center text-[#3a3a3a] transition-[transform,background-color] duration-300 hover:skew-x-10 sm:mb-10 sm:h-36 sm:w-[300px]">
-        {{ partial "components/app-logo" . }}
-
-
-        <h1 class="upper-text__header mb-0 text-4xl font-bold uppercase opacity-0">kevin oh</h1>
-        <h2 class="upper-text__subheader text-base opacity-0">> @aflashyrhetoric</h2>
-      </div>
-
-      <div class="lower-text__wrapper opacity-0">
-        <p class="lower-text__text [&_a]:underline">
-          software engineer <br />
-          <br /><br />
-          ex:
-          <a target="_blank" href="https://homelighthomeloans.com">homelight</a
-          >, <a target="_blank" href="https://nulab.com">nulab</a>,
-          <a target="_blank" href="https://adelie.co">adelie</a>
-        </p>
-        <!-- <p class="lower-text__text">formerly: front-end @ <a target="_blank" href="https://nulab.com">nulab</a></p> -->
-      </div>
-    </div>
+{{/* {{ partial "debug/template-label" "partials/pages/home.html" }} */}}
+{{/* Intro: the animated name box (see src/js/animation.js) + one-liner.
+  The upper-text__* / lower-text__* classes and the app-logo SVG are
+  animation hooks.
+*/}}
+<header class="hero__container">
+  {{/* {{ partial "debug/template-label" "partials/pages/home.html — intro (box: partials/components/app-logo.html)" }}
+  */}}
+  <div
+    class="upper-text__wrapper relative isolate mb-6 flex h-[96px] w-[200px] cursor-pointer select-none flex-col items-center justify-center text-ink transition-[transform,background-color] duration-300 hover:skew-x-10"
+  >
+    {{ partial "components/app-logo" . }}
+    <h1
+      class="upper-text__header text-xl font-semibold uppercase tracking-tight opacity-0"
+    >
+      kevin oh
+    </h1>
+    <p class="upper-text__subheader text-sm opacity-0">@aflashyrhetoric</p>
   </div>
-</div>
 
-<div class="section__container border border-neutral-300 p-4 opacity-0">
-  {{ partial "debug/template-label" "partials/pages/home.html — posts list" }}
-  <div class="section__inner -regular">
-    <div class="section__projects">
-      <ul class="project-box__list divide-y divide-neutral-200">
-        <!-- Iterate over all pages, for which the section is posts -->
-        {{ range $el, $val := where .Site.Pages "Section" "posts" }}
-          {{ if ne
-            $val.Title "posts"
-          }}
-            <!-- skip the first one, because it's a link to all -->
-            <li class="project-box__list-post py-3">
-              <a class="inner-link block hover:bg-neutral-100" href="{{ .RelPermalink }}">
-                <span class="post-heading block font-bold underline">
-                  {{ .Title }}
-                </span>
-                <span class="post-excerpt mt-1 block text-sm text-neutral-600">
-                  <!-- Will use 'summary' if defined in the front matter, otherwise
-            will generate a 70 word summary -->
-                  {{ $val.Summary }}
-                </span>
-              </a>
-            </li>
-          {{ end }}
-        {{ end }}
-      </ul>
-    </div>
-  </div>
-</div>
-<div class="section__container border border-neutral-300 p-4">
-  {{ partial "debug/template-label" "partials/pages/home.html — projects (data/projects/*.toml)" }}
-  <div class="section__inner -thin">
-    <div class="section__projects">
-      <h2 class="mb-3 text-xl font-bold">projects</h2>
-      <ul class="project-box__list -projects grid grid-cols-2 gap-4 sm:grid-cols-3">
-        {{ range hugo.Data.projects }}
-          {{ if not .archived }}
-            <li class="project-box__list-item border border-neutral-200 p-2">
-              <a target="_blank" href="/projects/{{ .filename }} ">
-                <img
-                  class="project-box__list-image h-auto w-full"
-                  src="{{ .thumbnail }}"
-                  srcset="{{ .thumbnail2 }} 2x"
-                />
-              </a>
-            </li>
-          {{ end }}
-        {{ end }}
-      </ul>
-    </div>
-  </div>
-</div>
+  <p class="text-medium inline-block font-medium no-underline">Kevin Oh</p>
+  <p class="lower-text__wrapper text-ink-muted opacity-0">Software Engineer</p>
+</header>
+
+<section class="mt-16 sm:mt-24">
+  {{/* {{ partial "home/section-heading.html" (dict "title" "About" "label" "partials/pages/home.html — about") }}
+  */}}
+  {{ partial "home/section-heading.html" (dict "title" "Bio") }}
+  <p class="text-ink-muted">
+    I build things for the web. Currently at
+    {{ partial "home/link.html" (dict "href" "https://plosive.app" "text" "Plosive" "external" true) }}.
+  </p>
+  <p class="text-ink-muted">
+    Previous:
+    {{ partial "home/link.html" (dict "href" "https://homelighthomeloans.com" "text" "HomeLight" "external" true) }},
+    {{ partial "home/link.html" (dict "href" "https://nulab.com" "text" "Nulab" "external" true) }},
+    and
+    {{ partial "home/link.html" (dict "href" "https://adelie.co" "text" "Adelie" "external" true) }}.
+  </p>
+</section>
+
+<section class="mt-16 sm:mt-24">
+  {{ partial "home/section-heading.html" (dict "title" "Founder") }}
+  <ul class="flex flex-col gap-1 sm:gap-0">
+    {{/* data/projects/*.toml entries with `founder = true` */}}
+    {{ range hugo.Data.projects }}
+      {{ if and .founder (not .hidden) }}
+        {{ partial "home/list-item.html" (dict "href" (printf "/projects/%s/" .filename) "title" .name "description" .tagline) }}
+      {{ end }}
+    {{ end }}
+  </ul>
+</section>
+
+<section class="mt-16 sm:mt-24">
+  {{ partial "home/section-heading.html" (dict "title" "Projects") }}
+  <ul class="flex flex-col gap-1 sm:gap-0">
+    {{ range hugo.Data.projects }}
+      {{ if and (not .archived) (not .hidden) (not .founder) }}
+        {{ partial "home/list-item.html" (dict "href" (printf "/projects/%s/" .filename) "title" .name "description" .tagline) }}
+      {{ end }}
+    {{ end }}
+    {{ partial "home/list-item.html" (dict "href" "/projects/" "title" "All projects →" "description" "Including the archived ones.") }}
+  </ul>
+</section>
+
+<section class="mt-16 sm:mt-24">
+  {{ partial "home/section-heading.html" (dict "title" "Writing" "label" "partials/pages/home.html — posts: content/posts") }}
+  <ul class="flex flex-col gap-1 sm:gap-0">
+    {{ range where .Site.RegularPages "Section" "posts" }}
+      {{/* front-matter `summary` if set, else a trimmed auto-summary */}}
+      {{ $desc := .Params.summary | default (.Summary | plainify | htmlUnescape | truncate 90) }}
+      {{ partial "home/list-item.html" (dict "href" .RelPermalink "title" .Title "description" $desc) }}
+    {{ end }}
+    {{ partial "home/list-item.html" (dict "href" "/posts/" "title" "All writing →") }}
+  </ul>
+</section>
+
+<section class="mt-16 sm:mt-24">
+  {{ partial "home/section-heading.html" (dict "title" "More" "label" "partials/pages/home.html — more") }}
+  <p class="text-ink-muted">
+    More about me on the
+    {{ partial "home/link.html" (dict "href" "/about/" "text" "about page") }}.
+    Elsewhere:
+    {{ partial "home/link.html" (dict "href" "https://github.com/aflashyrhetoric" "text" "GitHub" "external" true) }},
+    {{ partial "home/link.html" (dict "href" "https://twitter.com/aflashyrhetoric" "text" "Twitter" "external" true) }},
+    and
+    {{ partial "home/link.html" (dict "href" "https://www.youtube.com/channel/UCPxokqPdoBn5Ivb0C57S4MA" "text" "YouTube" "external" true) }}.
+  </p>
+</section>

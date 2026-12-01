@@ -28,7 +28,7 @@ I've been diving into the deeper end of TypeScript. Post on that Soon. :tm: Or m
 **I'm also currently studying:**
 
 - [**Go**](https://go.dev/), for use in Appledore, a personal relationships manager I'm working on building,
-- [**Laravel**](https://laravel.com/), for use in [Keys](/projects/keys), a configurator tool for mechanical keyboards (among other things)
+- [**Laravel**](https://laravel.com/), for use in Keys, a configurator tool for mechanical keyboards (among other things)
 - [**Strapi**](https://strapi.io/), for incredibly rapid back-end scaffolding for content-centric sites
 - [**Blender**](https://www.blender.org/), for 3D animations and visuals, with particular interest about potential exports to WebGL/similar
 - [**Godot**](https://godotengine.org/), for **game development**. I recently made an iOS recreation of an old mini-game from the video game Jak 2, and it was far more intuitive than I thought it'd be.

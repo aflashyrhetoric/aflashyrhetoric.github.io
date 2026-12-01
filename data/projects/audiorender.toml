@@ -1,0 +1,9 @@
+name = "AudioRender"
+filename = "audiorender"
+thumbnail = "/img/projects/audiorender.png"
+thumbnail2 = "/img/projects/audiorender@2x.png"
+tagline = "turn audio into upload-ready videos on macOS"
+description = "A macOS app that turns an MP3 into a simple, upload-ready video with waveforms and transcribed captions in a few clicks."
+hasCircularLogo = false
+archived = false
+founder = true  # listed under "Founder" on the homepage instead of Projects
