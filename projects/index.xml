@@ -1,112 +1,50 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title></title>
-    <link>/projects/</link>
-    <description>Recent content on </description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en</language><atom:link href="/projects/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Adelie Developer&#39;s Group</title>
-      <link>/projects/adg/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/projects/adg/</guid>
-      <description>🚨 A Note This group has long ago stopped being a resource for newer developers to share tips and support; it is now just a group of colleagues staying in touch. 😄 Beer me, Slackbot! 🍺 The Adelie Developer&amp;rsquo;s Group was an online, Slack-based study group for web development.
-The group is beginner-friendly and project-oriented. Currently, some of the members are working on individual developer portfolio websites using modern front-end tooling and best practices.</description>
-    </item>
-    
-    <item>
-      <title>Archetype</title>
-      <link>/projects/archetype/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/projects/archetype/</guid>
-      <description>All these product curation websites lately are just - &amp;ldquo;Top 10 Products For Working Professionals,&amp;rdquo; without any insight provided as to how those products - and more vitally, their combination - confer real value to its users. Products don&amp;rsquo;t exist in vacuums, they sit next to each other on your workspace.
-Archetype is at once a financial and cultural experiment, built with the intent to stop this thinly-veiled, indiscriminate rehashing of the same hundred-odd products, over and over.</description>
-    </item>
-    
-    <item>
-      <title>Backlog CLI</title>
-      <link>/projects/blg-cli/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/projects/blg-cli/</guid>
-      <description>Backlog CLI An (unofficial) command line utility for working with Backlog, a tool by Nulab, Inc.
-View on Github Values Be easy to &amp;ldquo;plug and play.&amp;rdquo; Provide shortcuts for a subset of your most frequently repeated actions, rather than achieving complete feature parity. In other words, it is designed to be a complement to Backlog, rather than a replacement for it. Main Features Quickly create, view, and open pull requests in the browser for your current branch &amp;amp; issue blg pr create [-b BRANCH_TO_MERGE_TO] blg pr ls blg pr open View and open your latest notifications blg n Quickly access misc links blg me to list links related to your user account.</description>
-    </item>
-    
-    <item>
-      <title>Keys</title>
-      <link>/projects/keys/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/projects/keys/</guid>
-      <description> Keys Explore and create shareable mechanical keyboard builds using the configurator tool. Get recommendations based on your preferences and use-case In development.
-Also check out archetype, a product curation blog I&amp;rsquo;m working on.
-Roadmap Explore deals Coordinate group-buys </description>
-    </item>
-    
-    <item>
-      <title>Lantern</title>
-      <link>/projects/lantern/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/projects/lantern/</guid>
-      <description>Checking Meh.com for the product of the day. Checking the availability of an Nvidia GTX 3080 at B&amp;amp;H Photo and a PS5 at Best Buy. Calculating compound interest over y years, with m monthly contributions assuming an s starting amount and r rate - among other factors. A relationship CRM to help me remember key dates and notes without having to labor over Google Calendar event creation.
-Lantern is the result of having to repeat the same manual routines daily for weeks.</description>
-    </item>
-    
-    <item>
-      <title>Milton Bros</title>
-      <link>/projects/milton-bros/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/projects/milton-bros/</guid>
-      <description>Milton &amp;amp; Candle The &amp;ldquo;Milton Bros&amp;rdquo; project was my first soiree into the world of character design. I&amp;rsquo;ve always had ambitions to develop a game - I think it&amp;rsquo;s the ultimate form of expression - and while I&amp;rsquo;m somewhat comfortable in learning the development side of things, creating game art was always an extremely foreign world.
-I designed Milton (pictured) and &amp;ldquo;Candle&amp;rdquo;, among several other bizarre characters, as a way to dive right into experimenting with simple shapes to build memorable characters.</description>
-    </item>
-    
-    <item>
-      <title>Mosu</title>
-      <link>/projects/mosu/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/projects/mosu/</guid>
-      <description>LinkedIn, Hired, Vettery, Indeed, Monster&amp;hellip;&amp;hellip;🙅‍♀️ Mosu (NOW RETIRED) arose out of my personal frustration with the process of job hunting. There are something like a dozen different &amp;ldquo;job board&amp;rdquo; websites, each with their own quirks. I found myself running around between ten different accounts, trying to remember which job applications were in which &amp;ldquo;state&amp;rdquo;:
-Saved, or &amp;ldquo;To Be Applied To&amp;rdquo; Application sent Currently interviewing Successfully received an offer The experience was horrible.</description>
-    </item>
-    
-    <item>
-      <title>Night Messenger</title>
-      <link>/projects/nightmessenger/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/projects/nightmessenger/</guid>
-      <description>Ow, my eyes 👀 Messenger.com is a relatively little-known messaging interface for Facebook Messenger. It&amp;rsquo;s a great (and less power-hungry) alternative to the little chat window you get as part of the standard Facebook desktop experience.
-I&amp;rsquo;d often work late in the night, and found that using Messenger.com would hurt my eyes. I had somewhat recently discovered the world of Chrome extension development, so I decided to dive in and see if I couldn&amp;rsquo;t make a darker theme for Messenger.</description>
-    </item>
-    
-    <item>
-      <title>Plosive</title>
-      <link>/projects/plosive/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/projects/plosive/</guid>
-      <description>Note: Plosive is currently only for school-based speech language pathologists in the United States. Since we&amp;rsquo;re based in New York, some of the features may also be calibrated to the needs of New York-based SLPs, though we want to be inclusive of all use-cases. More announcements to come.
-What is a Speech Language Pathologist? Speech-language pathologists (or &amp;ldquo;SLPs&amp;rdquo;) assess and help treat people who have speech, language, voice, and fluency disorders.</description>
-    </item>
-    
-    <item>
-      <title>Untitled Platformer</title>
-      <link>/projects/untitled-platformer/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/projects/untitled-platformer/</guid>
-      <description>Games are the art, music, dialog, and interactivity. I&amp;rsquo;ve always wanted to see what I would be able to produce.
-After years of intermittently trying and giving up on other game engines like Unity and Unreal, I found Godot. It&amp;rsquo;s node-based approach made sense to me, and I was off to the races.
-The project is on pause while I work on plosive, but far from abandoned in my heart.</description>
-    </item>
-    
-  </channel>
+	<channel>
+		<title></title>
+		<link>/projects/</link>
+		<description>Recent content on </description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<atom:link href="/projects/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Adelie Developer&#39;s Group</title>
+				<link>/projects/adg/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>/projects/adg/</guid>
+				<description>&lt;h4 id=&#34;rotating_light-a-note&#34;&gt;&amp;#x1f6a8; A Note&lt;/h4&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;This group has long ago stopped being a resource for newer developers to share tips and support; it is now just a group of colleagues staying in touch. &amp;#x1f604;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr /&gt;&#xA;&lt;h4 id=&#34;beer-me-slackbot-beer&#34;&gt;Beer me, Slackbot! &amp;#x1f37a;&lt;/h4&gt;&#xA;&lt;p&gt;The Adelie Developer&amp;rsquo;s Group was an online, Slack-based study group for web development.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>AudioRender</title>
+				<link>/projects/audiorender/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>/projects/audiorender/</guid>
+				<description>&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://audiorender.app/&#34;&gt;AudioRender&lt;/a&gt;&lt;/strong&gt; is a macOS app that lets you drop in an MP3 file and create simple, upload-ready videos with waveforms and transcriptions in a few clicks.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Night Messenger</title>
+				<link>/projects/nightmessenger/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>/projects/nightmessenger/</guid>
+				<description>&lt;h4 id=&#34;ow-my-eyes-eyes&#34;&gt;Ow, my eyes &amp;#x1f440;&lt;/h4&gt;&#xA;&lt;p&gt;Messenger.com is a relatively little-known messaging interface for Facebook Messenger. It&amp;rsquo;s a great (and less power-hungry) alternative to the little chat window you get as part of the standard Facebook desktop experience.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Plosive</title>
+				<link>/projects/plosive/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>/projects/plosive/</guid>
+				<description>&lt;p&gt;&lt;em&gt;&lt;strong&gt;Note&lt;/strong&gt;: Plosive is currently only for school-based speech language pathologists in the United States. Since we&amp;rsquo;re based in New York, some of the features may also be calibrated to the needs of New York-based SLPs, though we want to be inclusive of all use-cases. More announcements to come.&lt;/em&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Untitled Platformer</title>
+				<link>/projects/untitled-platformer/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>/projects/untitled-platformer/</guid>
+				<description>&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/keM_yDiKF-c?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;&lt;p&gt;I&amp;rsquo;ve always wanted to see what I would be able to produce.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

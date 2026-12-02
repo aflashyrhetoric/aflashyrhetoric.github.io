@@ -1,243 +1,143 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Kevin Oh | Web Developer on </title>
-    <link>/</link>
-    <description>Recent content in Kevin Oh | Web Developer on </description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en</language>
-    <lastBuildDate>Mon, 25 Dec 2023 17:00:21 -0500</lastBuildDate><atom:link href="/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Plosive - Built for SLPs</title>
-      <link>/posts/building-plosive/</link>
-      <pubDate>Mon, 25 Dec 2023 17:00:21 -0500</pubDate>
-      
-      <guid>/posts/building-plosive/</guid>
-      <description>How can we help speech language pathologists to do their best work?</description>
-    </item>
-    
-    <item>
-      <title>Stubborn</title>
-      <link>/posts/on-compromise/</link>
-      <pubDate>Mon, 25 Apr 2022 17:00:21 -0500</pubDate>
-      
-      <guid>/posts/on-compromise/</guid>
-      <description>An unjustifiably stubborn engineer is a ceiling for their team&amp;rsquo;s potential.</description>
-    </item>
-    
-    <item>
-      <title>Automation with Shortcuts on iOS</title>
-      <link>/posts/ios-shortcuts-automation/</link>
-      <pubDate>Fri, 25 Jun 2021 17:00:21 -0500</pubDate>
-      
-      <guid>/posts/ios-shortcuts-automation/</guid>
-      <description>I used the iOS Shortcuts automation tool and a Raspberry Pi to build a COVID-19 health screening check-in tool.</description>
-    </item>
-    
-    <item>
-      <title>Toddlers in Porsches with Plasma Weapons</title>
-      <link>/posts/toddlers-in-porsches/</link>
-      <pubDate>Thu, 25 Jun 2020 17:00:21 -0500</pubDate>
-      
-      <guid>/posts/toddlers-in-porsches/</guid>
-      <description>A note to self: remember to solve important problems.</description>
-    </item>
-    
-    <item>
-      <title>Developer Workflow Tips</title>
-      <link>/posts/workflow-tips/</link>
-      <pubDate>Fri, 24 Jan 2020 12:28:17 -0500</pubDate>
-      
-      <guid>/posts/workflow-tips/</guid>
-      <description>The list of workflow tips I wish I had when I started. Indefinitely a WIP.</description>
-    </item>
-    
-    <item>
-      <title>Learning Persistence</title>
-      <link>/posts/persistence/</link>
-      <pubDate>Fri, 05 May 2017 18:03:19 -0400</pubDate>
-      
-      <guid>/posts/persistence/</guid>
-      <description>I pause the Javascript tutorial I&amp;rsquo;m watching, then I close the tab. ES6 can wait until tomorrow - it&amp;rsquo;s just a hobby anyway.</description>
-    </item>
-    
-    <item>
-      <title>string parsing &amp; data extraction</title>
-      <link>/posts/developer-site/</link>
-      <pubDate>Thu, 27 Apr 2017 18:04:36 -0400</pubDate>
-      
-      <guid>/posts/developer-site/</guid>
-      <description>A recent project required converting a many-thousand-line document written in a proprietary syntax to Markdown. This is a peek at the messiness that ensued.</description>
-    </item>
-    
-    <item>
-      <title>&#34;Coding Is Too Hard&#34;</title>
-      <link>/posts/coding/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/coding/</guid>
-      <description>&lt;p&gt;Within the past two years, about a dozen people told me they’re extremely interested in learning how to code. Today, &lt;em&gt;none&lt;/em&gt; of them are programmers, developers, or even hobby coders. Most of them, as far as I know, have never even opened a text editor.&lt;/p&gt;</description>
-    </item>
-    
-    <item>
-      <title>Adelie Developer&#39;s Group</title>
-      <link>/projects/adg/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/projects/adg/</guid>
-      <description>🚨 A Note This group has long ago stopped being a resource for newer developers to share tips and support; it is now just a group of colleagues staying in touch. 😄 Beer me, Slackbot! 🍺 The Adelie Developer&amp;rsquo;s Group was an online, Slack-based study group for web development.
-The group is beginner-friendly and project-oriented. Currently, some of the members are working on individual developer portfolio websites using modern front-end tooling and best practices.</description>
-    </item>
-    
-    <item>
-      <title>Archetype</title>
-      <link>/projects/archetype/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/projects/archetype/</guid>
-      <description>All these product curation websites lately are just - &amp;ldquo;Top 10 Products For Working Professionals,&amp;rdquo; without any insight provided as to how those products - and more vitally, their combination - confer real value to its users. Products don&amp;rsquo;t exist in vacuums, they sit next to each other on your workspace.
-Archetype is at once a financial and cultural experiment, built with the intent to stop this thinly-veiled, indiscriminate rehashing of the same hundred-odd products, over and over.</description>
-    </item>
-    
-    <item>
-      <title>Backlog CLI</title>
-      <link>/projects/blg-cli/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/projects/blg-cli/</guid>
-      <description>Backlog CLI An (unofficial) command line utility for working with Backlog, a tool by Nulab, Inc.
-View on Github Values Be easy to &amp;ldquo;plug and play.&amp;rdquo; Provide shortcuts for a subset of your most frequently repeated actions, rather than achieving complete feature parity. In other words, it is designed to be a complement to Backlog, rather than a replacement for it. Main Features Quickly create, view, and open pull requests in the browser for your current branch &amp;amp; issue blg pr create [-b BRANCH_TO_MERGE_TO] blg pr ls blg pr open View and open your latest notifications blg n Quickly access misc links blg me to list links related to your user account.</description>
-    </item>
-    
-    <item>
-      <title>Good Design Is Not Subjective.</title>
-      <link>/posts/design/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/design/</guid>
-      <description>&lt;p&gt;&amp;ldquo;I&amp;rsquo;m not a designer, but I think the button should be blue. Just my two cents.&amp;rdquo;&lt;/p&gt;</description>
-    </item>
-    
-    <item>
-      <title>Keys</title>
-      <link>/projects/keys/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/projects/keys/</guid>
-      <description> Keys Explore and create shareable mechanical keyboard builds using the configurator tool. Get recommendations based on your preferences and use-case In development.
-Also check out archetype, a product curation blog I&amp;rsquo;m working on.
-Roadmap Explore deals Coordinate group-buys </description>
-    </item>
-    
-    <item>
-      <title>Lantern</title>
-      <link>/projects/lantern/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/projects/lantern/</guid>
-      <description>Checking Meh.com for the product of the day. Checking the availability of an Nvidia GTX 3080 at B&amp;amp;H Photo and a PS5 at Best Buy. Calculating compound interest over y years, with m monthly contributions assuming an s starting amount and r rate - among other factors. A relationship CRM to help me remember key dates and notes without having to labor over Google Calendar event creation.
-Lantern is the result of having to repeat the same manual routines daily for weeks.</description>
-    </item>
-    
-    <item>
-      <title>Milton Bros</title>
-      <link>/projects/milton-bros/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/projects/milton-bros/</guid>
-      <description>Milton &amp;amp; Candle The &amp;ldquo;Milton Bros&amp;rdquo; project was my first soiree into the world of character design. I&amp;rsquo;ve always had ambitions to develop a game - I think it&amp;rsquo;s the ultimate form of expression - and while I&amp;rsquo;m somewhat comfortable in learning the development side of things, creating game art was always an extremely foreign world.
-I designed Milton (pictured) and &amp;ldquo;Candle&amp;rdquo;, among several other bizarre characters, as a way to dive right into experimenting with simple shapes to build memorable characters.</description>
-    </item>
-    
-    <item>
-      <title>Mosu</title>
-      <link>/projects/mosu/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/projects/mosu/</guid>
-      <description>LinkedIn, Hired, Vettery, Indeed, Monster&amp;hellip;&amp;hellip;🙅‍♀️ Mosu (NOW RETIRED) arose out of my personal frustration with the process of job hunting. There are something like a dozen different &amp;ldquo;job board&amp;rdquo; websites, each with their own quirks. I found myself running around between ten different accounts, trying to remember which job applications were in which &amp;ldquo;state&amp;rdquo;:
-Saved, or &amp;ldquo;To Be Applied To&amp;rdquo; Application sent Currently interviewing Successfully received an offer The experience was horrible.</description>
-    </item>
-    
-    <item>
-      <title>Night Messenger</title>
-      <link>/projects/nightmessenger/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/projects/nightmessenger/</guid>
-      <description>Ow, my eyes 👀 Messenger.com is a relatively little-known messaging interface for Facebook Messenger. It&amp;rsquo;s a great (and less power-hungry) alternative to the little chat window you get as part of the standard Facebook desktop experience.
-I&amp;rsquo;d often work late in the night, and found that using Messenger.com would hurt my eyes. I had somewhat recently discovered the world of Chrome extension development, so I decided to dive in and see if I couldn&amp;rsquo;t make a darker theme for Messenger.</description>
-    </item>
-    
-    <item>
-      <title>Plosive</title>
-      <link>/projects/plosive/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/projects/plosive/</guid>
-      <description>Note: Plosive is currently only for school-based speech language pathologists in the United States. Since we&amp;rsquo;re based in New York, some of the features may also be calibrated to the needs of New York-based SLPs, though we want to be inclusive of all use-cases. More announcements to come.
-What is a Speech Language Pathologist? Speech-language pathologists (or &amp;ldquo;SLPs&amp;rdquo;) assess and help treat people who have speech, language, voice, and fluency disorders.</description>
-    </item>
-    
-    <item>
-      <title>Small beginnings</title>
-      <link>/scrawls/small-beginnings/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/scrawls/small-beginnings/</guid>
-      <description>Savor the winter bite,
-Though it stiffens your fingers to uselessness,
-Though as shards of glass, it moves to
-Pierce and flay you bare to bone
-Just to remind you again
-That you are not welcome here
-Savor it regardless; for it will
-Recommend you in the end, and testify on your behalf:
-He was cold so they could be warm
-Savor the exile,
-As their aspersions echo in triplicate,</description>
-    </item>
-    
-    <item>
-      <title>Tech Day 2017</title>
-      <link>/posts/techday/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/techday/</guid>
-      <description>I recently attended Tech Day 2017. (&amp;hellip;) Soon, I ditched the elevator pitch I had prepared almost immediately and just simply began to have earnest conversations with them about their current tools and processes. It was awesome.</description>
-    </item>
-    
-    <item>
-      <title>The Dangers of Blindly Loving Your Tools</title>
-      <link>/posts/tools/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/tools/</guid>
-      <description>This post was written back when Adelie was openly accepting new inquiries and projects.
-I once heard two friends arguing. One of them had recently come upon a windfall of cash, and wanted to make a big purchase: an upscale sports car. Upon hearing this, his miserly friend fired back, “you don’t even go places! Don’t buy a Porsche to drive to 711.”
-When I heard this biting exchange, I chuckled.</description>
-    </item>
-    
-    <item>
-      <title>Untitled Platformer</title>
-      <link>/projects/untitled-platformer/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/projects/untitled-platformer/</guid>
-      <description>Games are the art, music, dialog, and interactivity. I&amp;rsquo;ve always wanted to see what I would be able to produce.
-After years of intermittently trying and giving up on other game engines like Unity and Unreal, I found Godot. It&amp;rsquo;s node-based approach made sense to me, and I was off to the races.
-The project is on pause while I work on plosive, but far from abandoned in my heart.</description>
-    </item>
-    
-    <item>
-      <title>Websites Are Like Pants</title>
-      <link>/posts/websites-are-pants/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/websites-are-pants/</guid>
-      <description>This post was written back when Adelie was openly accepting new inquiries and projects.
-In 2005, psychologist Barry Schwartz took the stage at TEDGlobal in Oxford and proposed an idea: that “more is less.” You can watch the full video here, but the core idea is simple. To quote Schwartz, “With so many options to choose from, people find it very difficult to choose at all.” He tells a simple anecdote to that effect: many years ago, when he walked into a clothing store, there were only a few pairs of jeans to choose from.</description>
-    </item>
-    
-  </channel>
+	<channel>
+		<title>Kevin Oh | Web Developer on </title>
+		<link>/</link>
+		<description>Recent content in Kevin Oh | Web Developer on </description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 25 Dec 2023 17:00:21 -0500</lastBuildDate>
+		
+			<atom:link href="/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Plosive - Built for SLPs</title>
+				<link>/posts/building-plosive/</link>
+				<pubDate>Mon, 25 Dec 2023 17:00:21 -0500</pubDate>
+				<guid>/posts/building-plosive/</guid>
+				<description>How can we help speech language pathologists to do their best work?</description>
+			</item>
+			<item>
+				<title>Stubborn</title>
+				<link>/posts/on-compromise/</link>
+				<pubDate>Mon, 25 Apr 2022 17:00:21 -0500</pubDate>
+				<guid>/posts/on-compromise/</guid>
+				<description>An unjustifiably stubborn engineer is a ceiling for their team&amp;rsquo;s potential.</description>
+			</item>
+			<item>
+				<title>Automation with Shortcuts on iOS</title>
+				<link>/posts/ios-shortcuts-automation/</link>
+				<pubDate>Fri, 25 Jun 2021 17:00:21 -0500</pubDate>
+				<guid>/posts/ios-shortcuts-automation/</guid>
+				<description>I used the iOS Shortcuts automation tool and a Raspberry Pi to build a COVID-19 health screening check-in tool.</description>
+			</item>
+			<item>
+				<title>Toddlers in Porsches with Plasma Weapons</title>
+				<link>/posts/toddlers-in-porsches/</link>
+				<pubDate>Thu, 25 Jun 2020 17:00:21 -0500</pubDate>
+				<guid>/posts/toddlers-in-porsches/</guid>
+				<description>A note to self: remember to solve important problems.</description>
+			</item>
+			<item>
+				<title>Developer Workflow Tips</title>
+				<link>/posts/workflow-tips/</link>
+				<pubDate>Fri, 24 Jan 2020 12:28:17 -0500</pubDate>
+				<guid>/posts/workflow-tips/</guid>
+				<description>The list of workflow tips I wish I had when I started. Indefinitely a WIP.</description>
+			</item>
+			<item>
+				<title>Learning Persistence</title>
+				<link>/posts/persistence/</link>
+				<pubDate>Fri, 05 May 2017 18:03:19 -0400</pubDate>
+				<guid>/posts/persistence/</guid>
+				<description>I pause the Javascript tutorial I&amp;rsquo;m watching, then I close the tab. ES6 can wait until tomorrow - it&amp;rsquo;s just a hobby anyway.</description>
+			</item>
+			<item>
+				<title>String parsing &amp; data extraction</title>
+				<link>/posts/developer-site/</link>
+				<pubDate>Thu, 27 Apr 2017 18:04:36 -0400</pubDate>
+				<guid>/posts/developer-site/</guid>
+				<description>A recent project required converting a many-thousand-line document written in a proprietary syntax to Markdown. This is a peek at the messiness that ensued.</description>
+			</item>
+			<item>
+				<title>&#34;Coding Is Too Hard&#34;</title>
+				<link>/posts/coding/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>/posts/coding/</guid>
+				<description>&lt;p&gt;Within the past two years, about a dozen people told me they’re extremely interested in learning how to code. Today, &lt;em&gt;none&lt;/em&gt; of them are programmers, developers, or even hobby coders. Most of them, as far as I know, have never even opened a text editor.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Adelie Developer&#39;s Group</title>
+				<link>/projects/adg/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>/projects/adg/</guid>
+				<description>&lt;h4 id=&#34;rotating_light-a-note&#34;&gt;&amp;#x1f6a8; A Note&lt;/h4&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;This group has long ago stopped being a resource for newer developers to share tips and support; it is now just a group of colleagues staying in touch. &amp;#x1f604;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr /&gt;&#xA;&lt;h4 id=&#34;beer-me-slackbot-beer&#34;&gt;Beer me, Slackbot! &amp;#x1f37a;&lt;/h4&gt;&#xA;&lt;p&gt;The Adelie Developer&amp;rsquo;s Group was an online, Slack-based study group for web development.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>AudioRender</title>
+				<link>/projects/audiorender/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>/projects/audiorender/</guid>
+				<description>&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://audiorender.app/&#34;&gt;AudioRender&lt;/a&gt;&lt;/strong&gt; is a macOS app that lets you drop in an MP3 file and create simple, upload-ready videos with waveforms and transcriptions in a few clicks.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Don&#39;t Be Loyal To Tooling</title>
+				<link>/posts/tools/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>/posts/tools/</guid>
+				<description>&lt;p&gt;I once heard two friends arguing. One of them had recently come upon a windfall of cash, and wanted to make a big purchase: an upscale sports car. Upon hearing this, his miserly friend fired back, “you don’t even go places! Don’t buy a Porsche to drive to 711.”&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Good Design Is Not Subjective.</title>
+				<link>/posts/design/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>/posts/design/</guid>
+				<description>&lt;p&gt;&amp;ldquo;I&amp;rsquo;m not a designer, but I think the button should be blue. Just my two cents.&amp;rdquo;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Night Messenger</title>
+				<link>/projects/nightmessenger/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>/projects/nightmessenger/</guid>
+				<description>&lt;h4 id=&#34;ow-my-eyes-eyes&#34;&gt;Ow, my eyes &amp;#x1f440;&lt;/h4&gt;&#xA;&lt;p&gt;Messenger.com is a relatively little-known messaging interface for Facebook Messenger. It&amp;rsquo;s a great (and less power-hungry) alternative to the little chat window you get as part of the standard Facebook desktop experience.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Plosive</title>
+				<link>/projects/plosive/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>/projects/plosive/</guid>
+				<description>&lt;p&gt;&lt;em&gt;&lt;strong&gt;Note&lt;/strong&gt;: Plosive is currently only for school-based speech language pathologists in the United States. Since we&amp;rsquo;re based in New York, some of the features may also be calibrated to the needs of New York-based SLPs, though we want to be inclusive of all use-cases. More announcements to come.&lt;/em&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Small beginnings</title>
+				<link>/scrawls/small-beginnings/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>/scrawls/small-beginnings/</guid>
+				<description>&lt;p&gt;Savor the winter bite,&lt;/p&gt;&#xA;&lt;p&gt;Though it stiffens your fingers to uselessness,&lt;/p&gt;&#xA;&lt;p&gt;Though as shards of glass, it moves to&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Tech Day 2017</title>
+				<link>/posts/techday/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>/posts/techday/</guid>
+				<description>I recently attended Tech Day 2017. (&amp;hellip;) Soon, I ditched the elevator pitch I had prepared almost immediately and just simply began to have earnest conversations with them about their current tools and processes. It was awesome.</description>
+			</item>
+			<item>
+				<title>Untitled Platformer</title>
+				<link>/projects/untitled-platformer/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>/projects/untitled-platformer/</guid>
+				<description>&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/keM_yDiKF-c?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;&lt;p&gt;I&amp;rsquo;ve always wanted to see what I would be able to produce.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Websites Are Like Pants</title>
+				<link>/posts/websites-are-pants/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>/posts/websites-are-pants/</guid>
+				<description>&lt;p&gt;In 2005, psychologist Barry Schwartz took the stage at TEDGlobal in Oxford and proposed an idea: that “more is less.” You can &lt;a href=&#34;https://www.ted.com/talks/barry_schwartz_on_the_paradox_of_choice?language=en&#34;&gt;watch the full video here&lt;/a&gt;, but the core idea is simple. To quote Schwartz, “With so many options to choose from, people find it very difficult to choose &lt;em&gt;at all&lt;/em&gt;.” He tells a simple anecdote to that effect: many years ago, when he walked into a clothing store, there were only a few pairs of jeans to chooose from. Other than size, there wasn’t much variation.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

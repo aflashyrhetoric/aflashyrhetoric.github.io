@@ -13,30 +13,32 @@
   <title>Automation with Shortcuts on iOS</title>
 </head>
 
-<body class="page-post-single">
-
-<header class="header">
-<nav class="navbar -full-width">
+  <body>
+    <main class="mx-auto max-w-3xl space-y-6 p-4">
+      
+      <header class="header">
+  
+<nav class="navbar -full-width flex items-center gap-6">
 
     <a href="../../" class="navbar__name">🍙</a>
-    <ul class="navbar__list">
-      <li class="navbar__list-item"><a href="../../about" class="navbar__list-link">about</a></li>
-      <li class="navbar__list-item"><a href="../../projects" class="navbar__list-link">projects</a></li>
-      <li class="navbar__list-item"><a href="../../posts" class="navbar__list-link">blog</a></li>
+    <ul class="navbar__list flex gap-4">
+      <li class="navbar__list-item"><a href="../../about" class="navbar__list-link underline">about</a></li>
+      <li class="navbar__list-item"><a href="../../projects" class="navbar__list-link underline">projects</a></li>
+      <li class="navbar__list-item"><a href="../../posts" class="navbar__list-link underline">blog</a></li>
       
     </ul>
   </nav>
 </header>
 
 
-<div class="post-single">
-  <div class="post-single__heading-wrapper">
-    <h1 class="post-single__heading">Automation with Shortcuts on iOS</h1>
-    <h3 class="post-single__subheading">by Kevin Oh</h3>
-  </div>
-
-  <div class="post-single__content-wrapper">
-    <p>I never really got into Automator, the long-lived macOS scripting utility. I assumed Shortcuts would be similar to Automator - lots of theoretical potential, but nothing that yielded a net value in that equation of <strong>Time Spent Automating</strong> vs <strong>Time Saved From The Automation</strong>. Not for my use-cases anyway.</p>
+      <article class="pt-6">
+        
+        <header class="mb-4">
+          <h1 class="text-3xl font-bold">Automation with Shortcuts on iOS</h1>
+          <h3 class="text-neutral-400">by Kevin Oh</h3>
+        </header>
+        <div class="pt-6 prose prose-neutral max-w-none">
+          <p>I never really got into Automator, the long-lived macOS scripting utility. I assumed Shortcuts would be similar to Automator - lots of theoretical potential, but nothing that yielded a net value in that equation of <strong>Time Spent Automating</strong> vs <strong>Time Saved From The Automation</strong>. Not for my use-cases anyway.</p>
 <p>But Shortcuts has a unique benefit over Automator. <strong>You can trigger scripts with <code>Hey Siri</code>!</strong> Easily, I mean. I&rsquo;m sure there was a way to wire it up with Automator, but with Shortcuts, <code>Hey Siri</code> is included by default. Being able to trigger scripts from any Apple device - in particular, an Apple Watch - is uniquely empowering. I decided to look into automating some stuff.</p>
 <h2 id="todays-goal"><strong>Today&rsquo;s Goal</strong></h2>
 <p>Today&rsquo;s Goal: Automate away the need to fill out daily COVID health screening quizzes. I filled out the quiz with an eye on the Chrome Network tab. Initially, I just wanted to copy the POST request that gets sent on the form submission.</p>
@@ -90,7 +92,7 @@
 </li>
 <li>Show <code>Photos</code> (from Step 11)</li>
 </ol>
-<h2 id="subpar-ux-">Subpar UX 🤷</h2>
+<h2 id="subpar-ux-shrug">Subpar UX &#x1f937;</h2>
 <p>While all of this is happening, the user is simply shown a spinning pinwheel - not the best, but also not too bad considering the time saved. On successful operation, the iOS Shortcut script fires a notification containing the <code>textContent</code> we grabbed earlier.</p>
 <p>Shortcuts also, surprisingly, has an &ldquo;action&rdquo; for decoding base64-encoded strings - by piping the encoded screenshot image we grabbed earlier into this action, and then &ldquo;creating a new image&rdquo; from the resulting decoded string, we can construct an actual image and save it to the user&rsquo;s phone.</p>
 <p>To eliminate the need to constantly clear out these verification images, we can create dedicated album for these images, (e.g. <code>VERIFICATION</code>), and then delete all photos from that album at the very start of each script.</p>
@@ -110,24 +112,23 @@
 <li>run reports on those data sets</li>
 <li>i&rsquo;m just naming examples of everything a back-end can do so I&rsquo;ll stop here</li>
 </ul>
-<h2 id="try-it-out-">Try it out 😎</h2>
+<h2 id="try-it-out-sunglasses">Try it out &#x1f60e;</h2>
 <hr>
 
-    <a class="btn btn--accent" href="../../posts">View All Posts</a>
-  </div>
+        </div>
+        <a class="btn btn--accent mt-6 inline-block border border-neutral-400 px-3 py-1 underline hover:bg-neutral-100" href="../../posts">View All Posts</a>
+      </article>
+    </main>
 
-</div>
+    <footer class="footer relative mx-auto mt-6 max-w-3xl p-4 pt-10">
+  
 
-
-<footer class="footer">
-
-  <div class="footer__left">
+  <div class="footer__left [&_a]:mr-3 [&_a]:underline">
 
     <a href="https://www.youtube.com/channel/UCPxokqPdoBn5Ivb0C57S4MA">youtube</a> <a href="https://twitter.com/aflashyrhetoric">twitter</a> | <a href="https://github.com/aflashyrhetoric">github</a>
   </div>
 
-  
-  <div class="highlight-bar">
+  <div class="highlight-bar absolute inset-x-0 top-0 h-[25px] bg-linear-to-br from-[#d63bff] via-[#6b0cd8] to-[#6687ff] bg-size-[300%_300%] font-bold text-white opacity-0 animate-gradient">
     <marquee behavior="alternate" direction="" scrollamount="14">welcome to my site</marquee>
   </div>
 </footer>
@@ -137,6 +138,7 @@
 <script>try{Typekit.load({ async: true });}catch(e){}</script>
 <script type="text/javascript" src="../../js/app.js"></script>  
 <script>hljs.initHighlightingOnLoad();</script>
+
 
 </body>
 </html>
