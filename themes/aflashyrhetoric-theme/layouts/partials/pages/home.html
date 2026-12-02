@@ -41,6 +41,7 @@
 
 <section class="mt-16 sm:mt-24">
   {{ partial "home/section-heading.html" (dict "title" "Founder") }}
+  {{ partial "home/section-subheading.html" (dict "text" "My core projects") }}
   <ul class="flex flex-col gap-1 sm:gap-0">
     {{/* data/projects/*.toml entries with `founder = true` */}}
     {{ range partial "functions/ordered-projects.html" . }}
@@ -52,7 +53,8 @@
 </section>
 
 <section class="mt-16 sm:mt-24">
-  {{ partial "home/section-heading.html" (dict "title" "Projects") }}
+  {{ partial "home/section-heading.html" (dict "title" "Other Projects") }}
+  {{ partial "home/section-subheading.html" (dict "text" "Misc things I'm working on") }}
   <ul class="flex flex-col gap-1 sm:gap-0">
     {{ range partial "functions/ordered-projects.html" . }}
       {{ if and (not .archived) (not .hidden) (not .founder) }}
@@ -64,11 +66,12 @@
 </section>
 
 <section class="mt-16 sm:mt-24">
-  {{ partial "home/section-heading.html" (dict "title" "Writing" "label" "partials/pages/home.html — posts: content/posts") }}
+  {{ partial "home/section-heading.html" (dict "title" "Writing") }}
+  {{ partial "home/section-subheading.html" (dict "text" "Thoughts, thinkpieces, drivel") }}
   <ul class="flex flex-col gap-1 sm:gap-0">
     {{ range where .Site.RegularPages "Section" "posts" }}
-      {{/* front-matter `summary` if set, else a trimmed auto-summary */}}
-      {{ $desc := .Params.summary | default (.Summary | plainify | htmlUnescape | truncate 90) }}
+      {{/* front-matter `summary` if set, else text before <!--more-->, else an auto-summary (summaryLength in config.toml) */}}
+      {{ $desc := .Params.summary | default (.Summary | plainify | htmlUnescape) }}
       {{ partial "home/list-item.html" (dict "href" .RelPermalink "title" .Title "description" $desc) }}
     {{ end }}
     {{ partial "home/list-item.html" (dict "href" "/posts/" "title" "All writing →") }}
@@ -76,11 +79,8 @@
 </section>
 
 <section class="mt-16 sm:mt-24">
-  {{ partial "home/section-heading.html" (dict "title" "More" "label" "partials/pages/home.html — more") }}
+  {{ partial "home/section-heading.html" (dict "title" "Links") }}
   <p class="text-ink-muted">
-    More about me on the
-    {{ partial "home/link.html" (dict "href" "/about/" "text" "about page") }}.
-    Elsewhere:
     {{ partial "home/link.html" (dict "href" "https://github.com/aflashyrhetoric" "text" "GitHub" "external" true) }},
     {{ partial "home/link.html" (dict "href" "https://twitter.com/aflashyrhetoric" "text" "Twitter" "external" true) }},
     and

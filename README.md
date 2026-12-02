@@ -74,10 +74,10 @@ To see which templates a build actually used: `hugo --templateMetrics --renderTo
 ```sh
 brew bundle          # hugo
 nvm use              # Node 24
-yarn install
-yarn dev             # vite watch + hugo server → http://localhost:1313
+npm install
+npm run dev          # vite watch + hugo server → http://localhost:1313
 ```
 
 ## Deploy
-Commit your changes, then `yarn deploy` (or `./deploy.sh`). Make sure the
+Commit your changes, then `npm run deploy` (or `./deploy.sh`). Make sure the
 GitHub Pages setting points at the `main` branch.

@@ -1,0 +1,9 @@
+{{- /*
+  Label at the top of a homepage section (+ dev-only template label).
+  Usage:
+    <section class="mt-16 sm:mt-24">
+      {{ partial "home/section-heading.html" (dict "title" "Writing" "label" "partials/pages/home.html — posts") }}
+      ...
+    </section>
+*/ -}}
+<p class="mb-5 text-sm font-normal text-ink-muted sm:mb-4">{{ .text }}</h2>

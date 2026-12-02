@@ -21,8 +21,8 @@ echo "*** Clearing old build output (keeping public/.git)"
 find public -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
 
 echo "*** Building"
-yarn install --frozen-lockfile
-yarn build
+npm ci
+npm run build
 
 echo kevinoh.me > public/CNAME
 touch public/.nojekyll  # serve files as-is, skip GitHub's Jekyll step

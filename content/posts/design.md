@@ -18,17 +18,17 @@ Apples and oranges are both fruit, but on the off-chance that you’re a pirate 
 
 If even only by a little bit. Color is a great example of this. Many perceive all colors as being approximate equals: swap out red for blue — who cares! And indeed, if you’re just choosing your new home wallpaper, all colors _are_ equal in terms of importance. No one color is more qualified than another. It’s all up to you. Your home might end up looking like a mess of exploded condiment packets, but if it suits your taste, then it’s a success.
 
-But suppose you’re trying to encourage sales on a website. Is it _really_ the best idea to make everything scarlet red? Probably not, since we associate red with words and concepts like “_stop”_ and “_error.”_
+But suppose you’re trying to encourage sales on a website. Is it _really_ the best idea to make everything scarlet red? Probably not, since we associate red with words and concepts like “_stop”_ and “_error.”_ That is, unless you're trying to play on the red theme to sell a lingerie set or Valentine's Day card.
 
-If you’re trying to romance your partner with a Valentine’s Day Card, would you use bright green paper? Probably not. A deep red would play on our culture’s existing symbolic association with _love_ and _romance_ and may be more appropriate.
+If you’re sending in a serious job application, would you print it on pink or blue paper? Probably not - in this case, a formal black and white is the safer, conventional option - the absence of color entirely.
 
-Again: _there is nearly always a better choice._ A choice that is objectively superior.
+Again: _there is nearly always a better choice._ A choice that is objectively superior by some metric.
 
-#### Good design is not (completely) subjective.
+#### Good design is not subjective.
 
 _Good_ design is a standard built upon rational, defensible models and rules — a matter of function, not form. It is the foundation. This may be a bit of a semantic argument, but it’s an important one. Certain design choices may reflect a designer’s particular design philosophies and there’s certainly some wiggle room, but _they’re not personal opinions_.
 
-If a good designer advocates against the use of red, it’s not simply because he or she hates red. It’s because they understand _red — _its cultural connotations, its scientific relationship to other colors in the scheme or palette, etc — and they believe that its use would be either suboptimal or legitimately harmful. Treating this recommendation as being “the designer’s own personal opinion,” and subsequently dismissing it as such, is \_wrong_. It undermines their experience, impedes their ability to their job, and significantly reduces the amount of value that they can provide to you. It assumes that the designer’s job is simply to perform the “grunt work” of choosing a few colors. But that is not what a graphic designer does.
+If a good designer advocates against the use of red, it’s not because they hate red. It’s because they _understand_ red  - its cultural connotations, its scientific relationship to other colors in the scheme or palette, etc -  and they believe that its use would be either suboptimal or legitimately harmful. Treating this recommendation as being “the designer’s own personal opinion,” and subsequently dismissing it as such, is _wrong_. It undermines their experience, impedes their ability to their job, and significantly reduces the amount of value that they can provide to you. It assumes that the designer’s job is simply to perform the “grunt work” of choosing a few colors. But that is not what a graphic designer does.
 
 #### Design is a skilled, mental process that manifests in some tangible or visible end product or result.
 
@@ -97,7 +97,3 @@ Be respectful. Be willing to compromise.
 The problem I’ve described is a subtle, widespread one — it’s not exactly something that is fixed overnight. That’s not the goal — I don’t expect this post to be some magic salve that causes a worldwide explosion of productivity. But I also don’t want it to be a purely theoretical exercise, an article that makes you go “huh,” and then gets forgotten on the commute to work.
 
 I implore all readers, both designers and bosses, to have those awkward conversations about the nature of design work, cooperation, and trust. To tiptoe and explore that those tricky themes for themselves. As design work becomes more corporate, it’s tempting (from a managerial standpoint) to view designers as just the assets they produce, but this attitude is moving backwards. It’s divisive, alienating, and hurts more than just the designers, it hurts businesses as a whole. I firmly believe that the first actionable step toward achieving a healthy, productive, and cooperative professional working climate is to slow down and have more earnest conversations. Conversations are key.
-
----
-
-By [Kevin Oh](https://medium.com/@aflashyrhetoric) on [<time class="dt-published" datetime="2016-02-05T16:18:28.792Z">February 5, 2016</time>](https://medium.com/p/7591f75d79dc).

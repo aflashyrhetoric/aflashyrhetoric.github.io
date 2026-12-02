@@ -16,7 +16,7 @@ To be clear: I’m not going to try and say that coding is a walk in the park. I
 
 ### True Story Time!
 
-We’ll call him John. John is a bright kid with a good heart, but by his own admission, he was never the left-brained type. He likes basketball, _League Of Legends_, and watching movies.
+We’ll call him John. John is a bright kid with a good heart, but by his own admission, he was never the stereotypically bookish type. He likes basketball, _League Of Legends_, and watching movies.
 
 Two years ago, I was a staff member at a community event — details omitted for anonymity. John was there, and he seemed distracted. He was fidgeting anxiously — twiddling his thumbs and tapping his feet. Later, I saw him storm off. He slammed the door behind him. I followed.
 
@@ -28,13 +28,13 @@ In his book, **_Blue Like Jazz_**, Donald Miller says, “_Sometimes you have to
 
 > “I’m a web developer. I build sites by typing words on a screen.”
 
-He didn’t immediately understand how words on a screen (that is, how _code_) could result in a functioning program, so I used atoms as a metaphor. When specific atoms are arranged in a certain way, you get all kinds of things with different behaviors and properties. Water, rifles, tacos — everything was built with atoms. The metaphor wasn’t perfect, but he seemed to understand the gist.
+He didn’t immediately understand how words on a screen could result in a functioning program, so I used atoms as a metaphor. When specific atoms are arranged in a certain way, you get all kinds of things with different behaviors and properties. Water, rifles, tacos  - everything is built with atoms. The metaphor wasn’t perfect, but he seemed to understand the gist.
 
 --
 
 I stepped through some more examples with him. An hour later, we were talking about puzzles, loops, and simple algorithms.
 
-When non-coders see code, they see the intimidating syntax-highlighted wall of text itself, not the ideas that drive the text. And in so doing, they miss out on everything: the elegance of the concepts, the fun of building something from scratch, the ingenuity of it all. These are qualities that most every thoughtful person has an appreciation for.
+When non-coders see code, they see the intimidating syntax-highlighted wall of text _itself_, not the ideas that drive the text. And in so doing, they miss out on everything: the accessibility of the concepts, the fun of building something from scratch, the ingenuity of it all. These are qualities that most every thoughtful person has an appreciation for.
 
 Here’s my goal with this post.
 
@@ -99,7 +99,3 @@ As you can see, all of these concepts sort of stack on each other. I think that�
 For anyone who has been thinking about code as some arcane, cryptic art, it’s not. It’s certainly not easy, and it will uncomfortably bend your mind, but for some of you, it will absolutely be worth the effort. Coding encourages you to approach problems in new ways, to view situations more objectively, to juggle and consider many factors, and to constantly seek optimal solutions. And many of the fundamental concepts are things you already understand!
 
 So, I hope that’s enough to whet your appetite. I’ve only _barely_ scratched the surface, but this is only a blog post after all. Hopefully it’s a decent start that piqued your curiosity a little more. If you have any questions at all, feel free to email me directly at [aflashyrhetoric@gmail.com](mailto:aflashyrhetoric@gmail.com). Otherwise, good luck.
-
----
-
-By [Kevin Oh](https://medium.com/@aflashyrhetoric) on [<time class="dt-published" datetime="2016-02-12T22:09:12.741Z">February 12, 2016</time>](https://medium.com/p/c9a051d29a3a).

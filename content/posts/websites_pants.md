@@ -3,10 +3,9 @@ title = "Websites Are Like Pants"
 url = "/posts/websites-are-pants"
 +++
 
-<small>*This post was written back when Adelie was openly accepting new inquiries and projects.*</small>
+In 2005, psychologist Barry Schwartz took the stage at TEDGlobal in Oxford and proposed an idea: that “more is less.” You can [watch the full video here](https://www.ted.com/talks/barry_schwartz_on_the_paradox_of_choice?language=en), but the core idea is simple. To quote Schwartz, “With so many options to choose from, people find it very difficult to choose _at all_.” He tells a simple anecdote to that effect: many years ago, when he walked into a clothing store, there were only a few pairs of jeans to chooose from. Other than size, there wasn’t much variation.
 
----
-In 2005, psychologist Barry Schwartz took the stage at TEDGlobal in Oxford and proposed an idea: that “more is less.” You can [watch the full video here](https://www.ted.com/talks/barry_schwartz_on_the_paradox_of_choice?language=en), but the core idea is simple. To quote Schwartz, “With so many options to choose from, people find it very difficult to choose _at all_.” He tells a simple anecdote to that effect: many years ago, when he walked into a clothing store, there were only a few pairs of jeans to choose from. Other than size, there wasn’t much variation.
+<!--more-->
 
 The modern denim landscape, he laments, is not so simple. There’s boot cut, straight cut, skinny, acid-washed, “raw denim,” low-rider…it goes on. A hundred variations and a thousand brands to choose from. Faced with so many options, Schwartz is left to wonder: “_which_?”
 
@@ -106,6 +105,4 @@ But this is an important point that’s often forgotten: that we, as professiona
 
 Whether you’re a web developer writing code, a graphic designer designing an infographic, or a sales associate for a hat manufacturer, I urge you to remember that always: _we are more than just the things we make._
 
----
-
-By [Kevin Oh](https://medium.com/@aflashyrhetoric) on [<time class="dt-published" datetime="2016-01-22T17:17:37.072Z">January 22, 2016</time>](https://medium.com/p/13f4e608d199).
+<small>*This post was written back when Adelie was openly accepting new inquiries and projects.*</small>

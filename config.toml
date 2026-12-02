@@ -7,6 +7,9 @@ relativeURLs = true
 # No tags/categories are used, and the theme has no templates for them
 disableKinds = ["taxonomy", "term"]
 
+# Words in auto-generated summaries (posts without <!--more--> or a `summary` field)
+summaryLength = 15
+
 
 # Posts contain inline HTML (the old Blackfriday renderer allowed it by default)
 [markup.goldmark.renderer]

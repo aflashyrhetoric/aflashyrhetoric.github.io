@@ -11,14 +11,14 @@
   </head>
 
   <body>
-    <main class="mx-auto max-w-3xl space-y-6 p-4">
-      {{ partial "debug/template-label" "section/about.html → <main>" }}
+    <main class="mx-auto max-w-3xl p-4">
+      {{/*  {{ partial "debug/template-label" "section/about.html → <main>" }}  */}}
       {{ partial "modules/header-dev" . }}
 
 
-      <section class="section__container border border-neutral-300 p-4">
-        {{ partial "debug/template-label" "section/about.html — content (content/about/_index.md)" }}
-        <div class="section__content prose prose-neutral max-w-none">
+      <section class="mt-8">
+        {{/*  {{ partial "debug/template-label" "section/about.html — content (content/about/_index.md)" }}  */}}
+        <div class="prose prose-neutral max-w-none">
           <h1>Hello there!</h1>
           {{ .Content }}
         </div>

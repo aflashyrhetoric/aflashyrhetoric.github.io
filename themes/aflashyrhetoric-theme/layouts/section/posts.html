@@ -26,8 +26,9 @@
                 <a class="inner-link block hover:bg-neutral-100 p-4 rounded-md" href="{{ .RelPermalink }}">
                   <span class="post-heading block font-bold underline">{{ .Title }}</span>
                   <span class="post-excerpt mt-1 block text-sm text-neutral-600">
-                    {{/* front-matter `summary`, else an auto-generated ~70-word summary */}}
-                    {{ .Summary }}
+                    {{/* front-matter `summary`, else text before <!--more-->, else an auto-summary.
+                         Plain text: the excerpt sits inside an <a>, and links/paragraphs in it would break the card. */}}
+                    {{ .Params.summary | default (.Summary | plainify | htmlUnescape) }}
                   </span>
                 </a>
               </li>
