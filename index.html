@@ -20,7 +20,11 @@
 
     
     <link rel="stylesheet" type="text/css" href="./css/styles.css" />
-    <link rel="shortcut icon" type="image/png" href="./favicon.ico" />
+    
+<link rel="icon" href="./favicon.ico" sizes="48x48" />
+<link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+
     <meta property="og:title" content="Kevin Oh | FE Engineer" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://kevinoh.me" />
@@ -120,7 +124,11 @@
     <p class="upper-text__subheader text-sm opacity-0">@aflashyrhetoric</p>
   </div>
 
-  <p class="lower-text__wrapper text-medium inline-block font-medium no-underline">Kevin Oh</p>
+  <p
+    class="lower-text__wrapper text-medium inline-block font-medium no-underline"
+  >
+    Kevin Oh
+  </p>
   <p class="lower-text__wrapper text-ink-muted opacity-0">Software Engineer</p>
 </header>
 
@@ -136,7 +144,7 @@
   class="text-ink-muted underline decoration-line underline-offset-2 transition-colors hover:text-ink hover:decoration-ink-muted"
 >Plosive</a>.
   </p>
-  <p class="text-ink-muted">
+  <p class="text-ink-muted mb-8">
     Previous:
     <a
   href="https://homelighthomeloans.com" target="_blank" rel="noopener"
@@ -156,6 +164,18 @@
 
 <section class="mt-16 sm:mt-24">
   
+<h2 class="mb-3 text-lg font-bold text-ink sm:mb-2">About</h2>
+
+  <p class="text-ink-muted">
+    <a
+  href="./about/"
+  class="text-ink-muted underline decoration-line underline-offset-2 transition-colors hover:text-ink hover:decoration-ink-muted"
+>More about me here.</a>
+  </p>
+</section>
+
+<section class="mt-16 sm:mt-24">
+  
 <h2 class="mb-3 text-lg font-bold text-ink sm:mb-2">Founder</h2>
 
   <p class="mb-5 text-sm font-normal text-ink-muted sm:mb-4">My core projects</h2>
@@ -168,10 +188,23 @@
   <a
     href="./projects/plosive/"
     
-    class="-mx-4 flex flex-col rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
+    class="-mx-4 flex items-center gap-4 rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
   >
-    <span class="text-ink">Plosive</span>
-    <span class="text-ink-muted">a web application for speech language pathologists</span>
+    
+      <img
+        src="./img/projects/plosive.png"
+        srcset="./img/projects/plosive@2x.png 2x"
+        alt=""
+        width="40"
+        height="40"
+        loading="lazy"
+        class="size-10 shrink-0 object-cover rounded-lg"
+      />
+    
+    <span class="flex flex-col">
+      <span class="text-ink">Plosive</span>
+      <span class="text-ink-muted">a web application for speech language pathologists</span>
+    </span>
   </a>
 </li>
 
@@ -182,10 +215,23 @@
   <a
     href="./projects/audiorender/"
     
-    class="-mx-4 flex flex-col rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
+    class="-mx-4 flex items-center gap-4 rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
   >
-    <span class="text-ink">AudioRender</span>
-    <span class="text-ink-muted">turn audio into upload-ready videos on macOS</span>
+    
+      <img
+        src="./img/projects/audiorender.png"
+        srcset="./img/projects/audiorender@2x.png 2x"
+        alt=""
+        width="40"
+        height="40"
+        loading="lazy"
+        class="size-10 shrink-0 object-cover rounded-lg"
+      />
+    
+    <span class="flex flex-col">
+      <span class="text-ink">AudioRender</span>
+      <span class="text-ink-muted">turn audio into upload-ready videos on macOS</span>
+    </span>
   </a>
 </li>
 
@@ -221,10 +267,23 @@
   <a
     href="./projects/untitled-platformer/"
     
-    class="-mx-4 flex flex-col rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
+    class="-mx-4 flex items-center gap-4 rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
   >
-    <span class="text-ink">untitled platformer</span>
-    <span class="text-ink-muted">a platforming game built with the Godot game engine</span>
+    
+      <img
+        src="./img/projects/untitled-platformer.png"
+        srcset="./img/projects/untitled-platformer@2x.png 2x"
+        alt=""
+        width="40"
+        height="40"
+        loading="lazy"
+        class="size-10 shrink-0 object-cover rounded-lg"
+      />
+    
+    <span class="flex flex-col">
+      <span class="text-ink">untitled platformer</span>
+      <span class="text-ink-muted">a platforming game built with the Godot game engine</span>
+    </span>
   </a>
 </li>
 
@@ -234,10 +293,13 @@
   <a
     href="./projects/"
     
-    class="-mx-4 flex flex-col rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
+    class="-mx-4 flex items-center gap-4 rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
   >
-    <span class="text-ink">Other projects →</span>
-    <span class="text-ink-muted">Including the archived ones.</span>
+    
+    <span class="flex flex-col">
+      <span class="text-ink">Other projects →</span>
+      <span class="text-ink-muted">Including the archived ones.</span>
+    </span>
   </a>
 </li>
 
@@ -258,10 +320,13 @@
   <a
     href="./posts/building-plosive/"
     
-    class="-mx-4 flex flex-col rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
+    class="-mx-4 flex items-center gap-4 rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
   >
-    <span class="text-ink">Plosive - Built for SLPs</span>
-    <span class="text-ink-muted">How can we help speech language pathologists to do their best work?</span>
+    
+    <span class="flex flex-col">
+      <span class="text-ink">Plosive - Built for SLPs</span>
+      <span class="text-ink-muted">How can we help speech language pathologists to do their best work?</span>
+    </span>
   </a>
 </li>
 
@@ -272,10 +337,13 @@
   <a
     href="./posts/on-compromise/"
     
-    class="-mx-4 flex flex-col rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
+    class="-mx-4 flex items-center gap-4 rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
   >
-    <span class="text-ink">Stubborn</span>
-    <span class="text-ink-muted">An unjustifiably stubborn engineer is a ceiling for their team&#39;s potential.</span>
+    
+    <span class="flex flex-col">
+      <span class="text-ink">Stubborn</span>
+      <span class="text-ink-muted">An unjustifiably stubborn engineer is a ceiling for their team&#39;s potential.</span>
+    </span>
   </a>
 </li>
 
@@ -286,10 +354,13 @@
   <a
     href="./posts/ios-shortcuts-automation/"
     
-    class="-mx-4 flex flex-col rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
+    class="-mx-4 flex items-center gap-4 rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
   >
-    <span class="text-ink">Automation with Shortcuts on iOS</span>
-    <span class="text-ink-muted">I used the iOS Shortcuts automation tool and a Raspberry Pi to build a COVID-19 health screening check-in tool.</span>
+    
+    <span class="flex flex-col">
+      <span class="text-ink">Automation with Shortcuts on iOS</span>
+      <span class="text-ink-muted">I used the iOS Shortcuts automation tool and a Raspberry Pi to build a COVID-19 health screening check-in tool.</span>
+    </span>
   </a>
 </li>
 
@@ -300,10 +371,13 @@
   <a
     href="./posts/toddlers-in-porsches/"
     
-    class="-mx-4 flex flex-col rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
+    class="-mx-4 flex items-center gap-4 rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
   >
-    <span class="text-ink">Toddlers in Porsches with Plasma Weapons</span>
-    <span class="text-ink-muted">A note to self: remember to solve important problems.</span>
+    
+    <span class="flex flex-col">
+      <span class="text-ink">Toddlers in Porsches with Plasma Weapons</span>
+      <span class="text-ink-muted">A note to self: remember to solve important problems.</span>
+    </span>
   </a>
 </li>
 
@@ -314,10 +388,13 @@
   <a
     href="./posts/workflow-tips/"
     
-    class="-mx-4 flex flex-col rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
+    class="-mx-4 flex items-center gap-4 rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
   >
-    <span class="text-ink">Developer Workflow Tips</span>
-    <span class="text-ink-muted">The list of workflow tips I wish I had when I started. Indefinitely a WIP.</span>
+    
+    <span class="flex flex-col">
+      <span class="text-ink">Developer Workflow Tips</span>
+      <span class="text-ink-muted">The list of workflow tips I wish I had when I started. Indefinitely a WIP.</span>
+    </span>
   </a>
 </li>
 
@@ -328,10 +405,13 @@
   <a
     href="./posts/persistence/"
     
-    class="-mx-4 flex flex-col rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
+    class="-mx-4 flex items-center gap-4 rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
   >
-    <span class="text-ink">Learning Persistence</span>
-    <span class="text-ink-muted">I pause the Javascript tutorial I&#39;m watching, then I close the tab. ES6 can wait until tomorrow - it&#39;s just a hobby anyway.</span>
+    
+    <span class="flex flex-col">
+      <span class="text-ink">Learning Persistence</span>
+      <span class="text-ink-muted">I pause the Javascript tutorial I&#39;m watching, then I close the tab. ES6 can wait until tomorrow - it&#39;s just a hobby anyway.</span>
+    </span>
   </a>
 </li>
 
@@ -342,10 +422,13 @@
   <a
     href="./posts/developer-site/"
     
-    class="-mx-4 flex flex-col rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
+    class="-mx-4 flex items-center gap-4 rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
   >
-    <span class="text-ink">String parsing &amp; data extraction</span>
-    <span class="text-ink-muted">A recent project required converting a many-thousand-line document written in a proprietary syntax to Markdown. This is a peek at the messiness that ensued.</span>
+    
+    <span class="flex flex-col">
+      <span class="text-ink">String parsing &amp; data extraction</span>
+      <span class="text-ink-muted">A recent project required converting a many-thousand-line document written in a proprietary syntax to Markdown. This is a peek at the messiness that ensued.</span>
+    </span>
   </a>
 </li>
 
@@ -356,11 +439,14 @@
   <a
     href="./posts/coding/"
     
-    class="-mx-4 flex flex-col rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
+    class="-mx-4 flex items-center gap-4 rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
   >
-    <span class="text-ink">&#34;Coding Is Too Hard&#34;</span>
-    <span class="text-ink-muted">Within the past two years, about a dozen people told me they’re extremely interested in learning how to code. Today, none of them are programmers, developers, or even hobby coders. Most of them, as far as I know, have never even opened a text editor.
+    
+    <span class="flex flex-col">
+      <span class="text-ink">&#34;Coding Is Too Hard&#34;</span>
+      <span class="text-ink-muted">Within the past two years, about a dozen people told me they’re extremely interested in learning how to code. Today, none of them are programmers, developers, or even hobby coders. Most of them, as far as I know, have never even opened a text editor.
 </span>
+    </span>
   </a>
 </li>
 
@@ -371,11 +457,14 @@
   <a
     href="./posts/tools/"
     
-    class="-mx-4 flex flex-col rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
+    class="-mx-4 flex items-center gap-4 rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
   >
-    <span class="text-ink">Don&#39;t Be Loyal To Tooling</span>
-    <span class="text-ink-muted">I once heard two friends arguing. One of them had recently come upon a windfall of cash, and wanted to make a big purchase: an upscale sports car. Upon hearing this, his miserly friend fired back, “you don’t even go places! Don’t buy a Porsche to drive to 711.”
+    
+    <span class="flex flex-col">
+      <span class="text-ink">Don&#39;t Be Loyal To Tooling</span>
+      <span class="text-ink-muted">I once heard two friends arguing. One of them had recently come upon a windfall of cash, and wanted to make a big purchase: an upscale sports car. Upon hearing this, his miserly friend fired back, “you don’t even go places! Don’t buy a Porsche to drive to 711.”
 </span>
+    </span>
   </a>
 </li>
 
@@ -386,11 +475,14 @@
   <a
     href="./posts/design/"
     
-    class="-mx-4 flex flex-col rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
+    class="-mx-4 flex items-center gap-4 rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
   >
-    <span class="text-ink">Good Design Is Not Subjective.</span>
-    <span class="text-ink-muted">“I’m not a designer, but I think the button should be blue. Just my two cents.”
+    
+    <span class="flex flex-col">
+      <span class="text-ink">Good Design Is Not Subjective.</span>
+      <span class="text-ink-muted">“I’m not a designer, but I think the button should be blue. Just my two cents.”
 </span>
+    </span>
   </a>
 </li>
 
@@ -401,10 +493,13 @@
   <a
     href="./posts/techday/"
     
-    class="-mx-4 flex flex-col rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
+    class="-mx-4 flex items-center gap-4 rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
   >
-    <span class="text-ink">Tech Day 2017</span>
-    <span class="text-ink-muted">I recently attended Tech Day 2017. (...) Soon, I ditched the elevator pitch I had prepared almost immediately and just simply began to have earnest conversations with them about their current tools and processes. It was awesome.</span>
+    
+    <span class="flex flex-col">
+      <span class="text-ink">Tech Day 2017</span>
+      <span class="text-ink-muted">I recently attended Tech Day 2017. (...) Soon, I ditched the elevator pitch I had prepared almost immediately and just simply began to have earnest conversations with them about their current tools and processes. It was awesome.</span>
+    </span>
   </a>
 </li>
 
@@ -415,11 +510,14 @@
   <a
     href="./posts/websites-are-pants/"
     
-    class="-mx-4 flex flex-col rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
+    class="-mx-4 flex items-center gap-4 rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
   >
-    <span class="text-ink">Websites Are Like Pants</span>
-    <span class="text-ink-muted">In 2005, psychologist Barry Schwartz took the stage at TEDGlobal in Oxford and proposed an idea: that “more is less.” You can watch the full video here, but the core idea is simple. To quote Schwartz, “With so many options to choose from, people find it very difficult to choose at all.” He tells a simple anecdote to that effect: many years ago, when he walked into a clothing store, there were only a few pairs of jeans to chooose from. Other than size, there wasn’t much variation.
+    
+    <span class="flex flex-col">
+      <span class="text-ink">Websites Are Like Pants</span>
+      <span class="text-ink-muted">In 2005, psychologist Barry Schwartz took the stage at TEDGlobal in Oxford and proposed an idea: that “more is less.” You can watch the full video here, but the core idea is simple. To quote Schwartz, “With so many options to choose from, people find it very difficult to choose at all.” He tells a simple anecdote to that effect: many years ago, when he walked into a clothing store, there were only a few pairs of jeans to chooose from. Other than size, there wasn’t much variation.
 </span>
+    </span>
   </a>
 </li>
 
@@ -428,10 +526,13 @@
   <a
     href="./posts/"
     
-    class="-mx-4 flex flex-col rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
+    class="-mx-4 flex items-center gap-4 rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
   >
-    <span class="text-ink">All writing →</span>
     
+    <span class="flex flex-col">
+      <span class="text-ink">All writing →</span>
+      
+    </span>
   </a>
 </li>
 
