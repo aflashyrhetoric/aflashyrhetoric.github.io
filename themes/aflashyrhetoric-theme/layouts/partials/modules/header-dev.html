@@ -5,13 +5,13 @@
 <header class="header">
   {{/*  {{ partial "debug/template-label" "partials/modules/header-dev.html" }}  */}}
 {{ end -}}
-  <nav class="navbar -full-width flex items-center gap-6">
+  <nav class="navbar flex items-center gap-6 py-2">
 
-    <a href="/" class="navbar__name">🍙</a>
-    <ul class="navbar__list flex gap-4">
-      <li class="navbar__list-item"><a href="/about" class="navbar__list-link underline">about</a></li>
-      <li class="navbar__list-item"><a href="/projects" class="navbar__list-link underline">projects</a></li>
-      <li class="navbar__list-item"><a href="/posts" class="navbar__list-link underline">blog</a></li>
+    <a href="/" class="navbar__name transition-opacity hover:opacity-70" aria-label="Home">🍙</a>
+    <ul class="navbar__list flex gap-4 text-ink-muted">
+      <li class="navbar__list-item">{{ partial "home/link.html" (dict "href" "/about/" "text" "about") }}</li>
+      <li class="navbar__list-item">{{ partial "home/link.html" (dict "href" "/projects/" "text" "projects") }}</li>
+      <li class="navbar__list-item">{{ partial "home/link.html" (dict "href" "/posts/" "text" "blog") }}</li>
       {{/*  <li class="navbar__list-item"><a href="https://github.com/aflashyrhetoric" class="navbar__list-link">github</a></li>  */}}
     </ul>
   </nav>

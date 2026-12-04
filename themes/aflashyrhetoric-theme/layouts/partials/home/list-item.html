@@ -2,15 +2,32 @@
   One row in a homepage list: title + one-line muted description.
   Usage:
     {{ partial "home/list-item.html" (dict "href" .RelPermalink "title" .Title "description" "...") }}
-  Optional: "external" true → opens in a new tab.
+  Optional:
+    "external" true      → opens in a new tab
+    "thumbnail" "/img/…" → small image to the left of the text
+    "thumbnail2" "/img/…@2x" → retina version of the thumbnail
+    "circular" true      → round the thumbnail into a circle
 */ -}}
 <li>
   <a
     href="{{ .href }}"
     {{ if .external }}target="_blank" rel="noopener"{{ end }}
-    class="-mx-4 flex flex-col rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
+    class="-mx-4 flex items-center gap-4 rounded-md px-4 py-2 transition-colors hover:bg-hover sm:py-3"
   >
-    <span class="text-ink">{{ .title }}</span>
-    {{ with .description }}<span class="text-ink-muted">{{ . }}</span>{{ end }}
+    {{ with .thumbnail }}
+      <img
+        src="{{ . }}"
+        {{ with $.thumbnail2 }}srcset="{{ . }} 2x"{{ end }}
+        alt=""
+        width="40"
+        height="40"
+        loading="lazy"
+        class="size-10 shrink-0 object-cover {{ if $.circular }}rounded-full{{ else }}rounded-lg{{ end }}"
+      />
+    {{ end }}
+    <span class="flex flex-col">
+      <span class="text-ink">{{ .title }}</span>
+      {{ with .description }}<span class="text-ink-muted">{{ . }}</span>{{ end }}
+    </span>
   </a>
 </li>

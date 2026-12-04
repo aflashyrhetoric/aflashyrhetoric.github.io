@@ -18,7 +18,11 @@
     <p class="upper-text__subheader text-sm opacity-0">@aflashyrhetoric</p>
   </div>
 
-  <p class="lower-text__wrapper text-medium inline-block font-medium no-underline">Kevin Oh</p>
+  <p
+    class="lower-text__wrapper text-medium inline-block font-medium no-underline"
+  >
+    Kevin Oh
+  </p>
   <p class="lower-text__wrapper text-ink-muted opacity-0">Software Engineer</p>
 </header>
 
@@ -30,12 +34,19 @@
     I build things for the web. Currently at
     {{ partial "home/link.html" (dict "href" "https://plosive.app" "text" "Plosive" "external" true) }}.
   </p>
-  <p class="text-ink-muted">
+  <p class="text-ink-muted mb-8">
     Previous:
     {{ partial "home/link.html" (dict "href" "https://homelighthomeloans.com" "text" "HomeLight" "external" true) }},
     {{ partial "home/link.html" (dict "href" "https://nulab.com" "text" "Nulab" "external" true) }},
     and
     {{ partial "home/link.html" (dict "href" "https://adelie.co" "text" "Adelie" "external" true) }}.
+  </p>
+</section>
+
+<section class="mt-16 sm:mt-24">
+  {{ partial "home/section-heading.html" (dict "title" "About") }}
+  <p class="text-ink-muted">
+    {{ partial "home/link.html" (dict "href" "/about/" "text" "More about me here.") }}
   </p>
 </section>
 
@@ -46,7 +57,7 @@
     {{/* data/projects/*.toml entries with `founder = true` */}}
     {{ range partial "functions/ordered-projects.html" . }}
       {{ if and .founder (not .hidden) }}
-        {{ partial "home/list-item.html" (dict "href" (printf "/projects/%s/" .filename) "title" .name "description" .tagline) }}
+        {{ partial "home/list-item.html" (dict "href" (printf "/projects/%s/" .filename) "title" .name "description" .tagline "thumbnail" .thumbnail "thumbnail2" .thumbnail2 "circular" .hasCircularLogo) }}
       {{ end }}
     {{ end }}
   </ul>
@@ -58,7 +69,7 @@
   <ul class="flex flex-col gap-1 sm:gap-0">
     {{ range partial "functions/ordered-projects.html" . }}
       {{ if and (not .archived) (not .hidden) (not .founder) }}
-        {{ partial "home/list-item.html" (dict "href" (printf "/projects/%s/" .filename) "title" .name "description" .tagline) }}
+        {{ partial "home/list-item.html" (dict "href" (printf "/projects/%s/" .filename) "title" .name "description" .tagline "thumbnail" .thumbnail "thumbnail2" .thumbnail2 "circular" .hasCircularLogo) }}
       {{ end }}
     {{ end }}
     {{ partial "home/list-item.html" (dict "href" "/projects/" "title" "Other projects →" "description" "Including the archived ones.") }}
